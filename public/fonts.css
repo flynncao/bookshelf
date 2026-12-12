@@ -1,0 +1,44 @@
+@font-face {
+  font-family: "Snell-Bold";
+  src: url("https://cdn.jsdelivr.net/gh/flynncao/astro-blog@e356859b71aa2a7d544e9fc6b37af3525f644ed4/public/fonts/Snell-Bold-SF.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 600;
+  unicode-range: U+0020-007E,U+00A1-00A3,U+00A5,U+00A7-00AB,U+00AE-00B0,U+00B4,U+00B6-00B8,U+00BA-00BB,U+00BF-0107,U+010A-0113,U+0116-011B,U+011E-0123,U+0127,U+012A-012B,U+012E-0131,U+0136-0137,U+0139-013E,U+0141-0148,U+0150-0155,U+0158-015B,U+015E-0161,U+0164-0165,U+016A-016B,U+016E-017E,U+0218-021B,U+02BC,U+02C6-02C7,U+02D8-02DD,U+0300-0304,U+0306-0308,U+030A-030C,U+0326-0328,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D7,U+0401-0402,U+0404,U+0406-040B,U+040E-044F,U+0451-0452,U+0454,U+0456-045B,U+045E-045F,U+0490-0493,U+0496-0497,U+049A-049B,U+04A2-04A3,U+04AE-04B3,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04E2-04E3,U+04E8-04E9,U+04EE-04EF,U+1E80-1E85,U+1EF2-1EF3,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212;
+}
+@font-face {
+  font-family: "Snell-Black";
+  src: url("https://cdn.jsdelivr.net/gh/flynncao/astro-blog@e356859b71aa2a7d544e9fc6b37af3525f644ed4/public/fonts/Snell-Black-SF.woff2") format("woff2");
+  font-display: swap;
+  font-weight: 700;
+  unicode-range: U+0020-007E,U+00A1-00A3,U+00A5,U+00A7-00AB,U+00AE-00B0,U+00B4,U+00B6-00B8,U+00BA-00BB,U+00BF-0107,U+010A-0113,U+0116-011B,U+011E-0123,U+0127,U+012A-012B,U+012E-0131,U+0136-0137,U+0139-013E,U+0141-0148,U+0150-0155,U+0158-015B,U+015E-0161,U+0164-0165,U+016A-016B,U+016E-017E,U+0218-021A,U+02BC,U+02C6-02C7,U+02D8-02DD,U+0300-0304,U+0306-0308,U+030A-030C,U+0327-0328,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D7,U+0401-0402,U+0404,U+0406-040B,U+040E-044F,U+0451-0452,U+0454,U+0456-045B,U+045E-045F,U+0490-0493,U+0496-0497,U+049A-049B,U+04A2-04A3,U+04AE-04B3,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04E2-04E3,U+04E8-04E9,U+04EE-04EF,U+1E80-1E85,U+1EF2-1EF3,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2122,U+2212;
+}
+@font-face {
+  font-family: "STIX-Italic";
+  src: url("https://cdn.jsdelivr.net/gh/flynncao/astro-blog@e356859b71aa2a7d544e9fc6b37af3525f644ed4/public/fonts/STIX-Italic-VF.woff2") format("woff2-variations");
+  font-display: swap;
+  font-weight: 400 700;
+  unicode-range: U+0020-007E,U+00A1-00A3,U+00A5,U+00A7-00AB,U+00AE-00B0,U+00B4,U+00B6-00B8,U+00BA-00BB,U+00BF-0107,U+010A-0113,U+0116-011B,U+011E-0123,U+0126-0127,U+012A-012B,U+012E-0131,U+0136-0137,U+0139-013E,U+0141-0148,U+0150-0155,U+0158-015B,U+015E-0161,U+0164-0165,U+016A-016B,U+016E-017E,U+0218-021B,U+0237,U+02BC,U+02C6-02C7,U+02D8-02DD,U+0300-0304,U+0306-0308,U+030A-030C,U+0326-0328,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CE,U+0401-0402,U+0404,U+0406-040B,U+040E-044F,U+0451-0452,U+0454,U+0456-045B,U+045E-045F,U+0490-0491,U+1E80-1E85,U+1E9E,U+1EF2-1EF3,U+2013-2014,U+2018-201A,U+201C-201E,U+2022,U+2026,U+2039-203A,U+20AC,U+2116,U+2122,U+2212,U+25CC;
+}
+@font-face {
+  font-family: "EarlySummer-Subset";
+  src: url("./fonts/EarlySummer-VF-Subset.woff2") format("woff2-variations");
+  font-display: swap;
+  font-weight: 400 700;
+  unicode-range: U+4E8E,U+5173,U+6587,U+6807,U+7AE0,U+7B7E;
+}
+@font-face{font-family:"EarlySummer";src: url("./fonts/b965859f69d8ccceaf0e2d6292afbcfb.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+30C9,U+30EB,U+30EF;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/e6e8ce2c5972ab665630bb705383d0fb.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+30B6;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/d893e9b307d96041e9cfcbd03761b9f4.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+74E3;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/e963c7ed7104c2d6d68fcb5f952fe2f5.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+8C46;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/885bb7ab0717e8a47fc17f953adcdbf1.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+6D45;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/58d55eeef4cf455e86a1142b1f3110d3.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+518C,U+7B7E;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/95be5462b91b9a0458797cdc89d94cb5.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+4E66,U+5171,U+7AE0;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/45367b060e8ba0aa2507e6b91b86620b.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+6DF1,U+8272;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/ee54e0d86edf068c6c9cbddb76a856fe.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+5F55,U+8BB0;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/d2718da923fce8e7ea229d65e306e92c.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+8BFB,U+9879;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/9ffe17f9c0e4cc4356cb3f08ffdb9c6d.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+4E0E,U+5168,U+60F3,U+67B6;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/2a7e2d0e59d3f638074c50fab39fdef1.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+5173,U+6807,U+76EE,U+90E8;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/1268e5072156188d601f1eeb4473655d.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+4E8E,U+6587,U+672C;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/42a9efc11298368ecdc1b85ab46f0b4f.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+5728,U+7684,U+8FC7;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/298d96ea561e419a4104bc9fc18499ce.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+0061,U+0069,U+006A,U+006D,U+0079;}
+@font-face{font-family:"EarlySummer";src: url("./fonts/f612c78a5544ff2dd3e8296ac3e58344.woff2")format("woff2-variations");font-display:swap;font-weight:400 700;unicode-range: U+004D;}

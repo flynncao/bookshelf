@@ -1,0 +1,36 @@
+---
+import { existsSync } from 'node:fs';
+import type catalog from '../../data/catalog.json';
+
+type Book = (typeof catalog.books)[number];
+const { book, labels } = Astro.props as { book: Book; labels: Record<string, string> };
+const filename = book.cover?.split('/').pop();
+const cover = filename && existsSync(new URL('../../public/covers/' + filename, import.meta.url))
+  ? './covers/' + filename : book.cover;
+const mainSource = book.sources.find(source => source.name === '豆瓣') ?? book.sources[0];
+const longReview = (book.comment?.length ?? 0) > 160;
+---
+<li class="book" data-status={book.status}>
+  <div class="cover-frame" aria-hidden="true">
+    <div class="cover-fallback"><span>{book.title}</span></div>
+    {cover && <img class="cover" src={cover} alt="" width="92" height="138" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.hidden=true" />}
+  </div>
+  <div>
+    <h2 class="book-title">
+      <a href={mainSource.url}>{book.title}</a>
+      {book.titleAlt && <span class="zh">/ {book.titleAlt}</span>}
+    </h2>
+    <p class="book-author">{book.author}</p>
+    <div class="badges">
+      <span class={'badge status-' + book.status}>{labels[book.status]}</span>
+      {book.rating && <span class="stars" aria-label={`评分 ${book.rating} / 5`}><span aria-hidden="true">{'★'.repeat(book.rating)}{'☆'.repeat(5 - book.rating)}</span> {book.rating}/5</span>}
+      {book.date && <span class="badge">{book.date}</span>}
+    </div>
+    {book.comment && (longReview
+      ? <details class="review"><summary><span class="review-excerpt">{book.comment.slice(0, 140)}… </span><span class="more">展开短评</span><span class="less">收起短评</span></summary><p class="note">{book.comment}</p></details>
+      : <p class="note">{book.comment}</p>)}
+    <div class="sources">
+      {book.sources.map((source, index) => <>{index > 0 && <span class="delimiter" aria-hidden="true">·</span>}<a href={source.url}>{source.name}{book.statusConflict && ' · ' + labels[source.status]}</a></>)}
+    </div>
+  </div>
+</li>

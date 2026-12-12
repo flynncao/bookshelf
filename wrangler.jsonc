@@ -1,0 +1,11 @@
+{
+  "name": "personal-bookshelf",
+  "main": "edge/worker.mjs",
+  "compatibility_date": "2025-06-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "books.flynncao.uk/*", "zone_name": "flynncao.uk" },
+    { "pattern": "book.flynncao.uk/*", "zone_name": "flynncao.uk" }
+  ]
+}

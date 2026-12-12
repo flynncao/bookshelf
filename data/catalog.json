@@ -1,0 +1,3357 @@
+{
+  "updated": "2026-12-13T01:28:58+08:00",
+  "books": [
+    {
+      "title": "Siddhartha",
+      "titleAlt": "Siddharta",
+      "author": "Hermann Hesse",
+      "status": "read",
+      "rating": 5,
+      "date": "2026-01-18",
+      "comment": "To live is to experience. Siddhartha had lived his life, moving through pleasure and suffering, loss and healing. The world wounded him, yet through those wounds he learned what no teaching can give: wisdom cannot be spoken, only lived. And still there is a path—a river, a grove—where one may meditate, fast, and listen. There is always a Govinda who once was us, a Kamala who opens the way to love and sorrow, a Kamaswami who binds us to wealth and desire, and a child and Brahmin father who call us back to responsibility.\nFor those who seek heaven or perfect teachings to escape suffering, Siddhartha offers no doctrine. He asks only that we listen. In every voice of the world—pain and joy, sin and grace, stone and river—there is the same wholeness. Nothing is separate, nothing is meaningless. To love the world as it is, without judgment or desire to change it, is wisdom itself.",
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s4465995.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/42639871-siddharta",
+          "status": "read",
+          "rating": 5,
+          "date": "Jan 19, 2026"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1732250/",
+          "status": "read",
+          "rating": 5,
+          "date": "2026-01-18"
+        }
+      ]
+    },
+    {
+      "title": "局外人",
+      "titleAlt": "The Outsider",
+      "author": "[法] 阿尔贝·加缪",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-11-30",
+      "comment": "**spoiler alert** The logical world is run by sensual man, you can expect but the world, and the people in it will answer you nothing. Meursault’s crime is not murder, but authenticity, he found a devastating freedom in his finals. We are the judge and even prison of our own, policing our feelings for the comfort of belongings. Am I brave enough to live for the raw, sensual truth of our existence, or this “logical world”? One must have pause his condemnation, if only for a second to discover their own freedom, the world will tremble and fear.",
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s4468484.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/15686.The_Outsider",
+          "status": "read",
+          "rating": 4,
+          "date": "Nov 29, 2025"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/4908885/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-11-30"
+        }
+      ]
+    },
+    {
+      "title": "Python Programming: An Introduction to Computer Science, Fourth Edition",
+      "titleAlt": null,
+      "author": "Zelle, John M.",
+      "status": "read",
+      "rating": 4,
+      "date": "May 04, 2025",
+      "comment": "I really lvoe John Zelle’s approach to breaking down complex concepts—it’s a great example of computational thinking in action.",
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/210003416-python-programming",
+          "status": "read",
+          "rating": 4,
+          "date": "May 04, 2025"
+        }
+      ]
+    },
+    {
+      "title": "Rita Hayworth and Shawshank Redemption a Story from Different Seasons",
+      "titleAlt": "Rita Hayworth and Shawshank Redemption",
+      "author": "Stephen King、[美] 斯蒂芬·金",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-06-03",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s3243540.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/39664.Rita_Hayworth_and_Shawshank_Redemption",
+          "status": "read",
+          "rating": 4,
+          "date": "Sep 16, 2025"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1461748/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-06-03"
+        }
+      ]
+    },
+    {
+      "title": "Deep Work",
+      "titleAlt": "Deep Work: Rules for Focused Success in a Distracted World",
+      "author": "Cal Newport",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-04-02",
+      "comment": "The sections discussing the pros and cons of dropping social media and other \"productivity\" tools are particularly useful. The breakdown of the FoMO effect teaches not only how to capture people's attention but also delivers a powerful reminder to those of us who rely on tweet reactions and reposts to simulate meaningful interactions. The strategies for distinguishing between work and life through a fixed schedule, as well as further reducing shallow work, may prove to be more effective and practical than those in Atomic Habits. Many of the ideas presented in this book resonate with those of David Allen, particularly the emphasis on minimizing the mental burden of the present moment to create an environment conducive to uninterrupted flow.",
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s29497013.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/25744928-deep-work",
+          "status": "read",
+          "rating": 4,
+          "date": "Jan 21, 2025"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26649613/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-04-02"
+        }
+      ]
+    },
+    {
+      "title": "The Subtle Art of Not Giving a F*ck",
+      "titleAlt": "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life",
+      "author": "Mark Manson",
+      "status": "read",
+      "rating": 2,
+      "date": "2025-01-19",
+      "comment": "The biggest problem with this book, whether it's offering comforting advice or being blunt, is that each chapter presents a theoretical outcome, but these are constantly tied to the chapter titles with disorganized, story-like theories that are impossible to execute, despite being labeled as a “self-help” book. The first half is full of casual use of the f-word, and the second half is flooded with “entitlement” here and there. I'm done of his cheap attempts to court popularit. In the final chapter, he reached enlightenment on the cliffs of Cape of Good Hope, grasping the true meaning of life and death. It’s like the Buddha achieving enlightenment under a fig tree —genius!",
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s29444353.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/28257707-the-subtle-art-of-not-giving-a-f-ck",
+          "status": "read",
+          "rating": 2,
+          "date": "Jan 19, 2025"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26895197/",
+          "status": "read",
+          "rating": 2,
+          "date": "2025-01-19"
+        }
+      ]
+    },
+    {
+      "title": "Cognitive Behavioral Therapy for Depression: Essential Strategies to Manage Negative Thoughts and Start Living Your Life",
+      "titleAlt": null,
+      "author": "Thompson, Monique A.",
+      "status": "read",
+      "rating": 4,
+      "date": "Dec 31, 2024; Dec 27, 2024",
+      "comment": "The last book of 2024, Cognitive Behavioural Therapy for Depression, may not have been the most helpful to me personally, but I would recommend it to anyone with tendencies toward depression or complex psychological issues.\n\nAvoid mind-reading, don’t overly trust your mind's “feelings” towards others or things, and don’t demand perfection. Learn to love yourself, accept yourself, and care for yourself. Stay true to yourself, and alwaysd seek help from others when needed.",
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/55742256-cognitive-behavioral-therapy-for-depression",
+          "status": "read",
+          "rating": 4,
+          "date": "Dec 31, 2024; Dec 27, 2024"
+        }
+      ]
+    },
+    {
+      "title": "The Courage to Be Disliked: How to Free Yourself, Change Your Life and Achieve Real Happiness",
+      "titleAlt": null,
+      "author": "Kishimi, Ichiro",
+      "status": "read",
+      "rating": 3,
+      "date": "Apr 02, 2024",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/43306206-the-courage-to-be-disliked",
+          "status": "read",
+          "rating": 3,
+          "date": "Apr 02, 2024"
+        }
+      ]
+    },
+    {
+      "title": "The Latte Factor",
+      "titleAlt": "The Latte Factor: Why You Don't Have to Be Rich to Live Rich",
+      "author": "David Bach、John David Mann",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-02-06",
+      "comment": "A book that makes you realize how extravagant Americans can be. The theories are solid, but most concepts feel a bit outdated and irrelevant for East Asians in 2024, especially the part about piggy banks. Moreover, the idea of \"live rich now\" just follows the well-trodden path of saving → starting a business → achieving financial freedom.",
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33534967.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/42672465-the-latte-factor",
+          "status": "read",
+          "rating": 3,
+          "date": "Feb 06, 2025"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/34912415/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-02-06"
+        }
+      ]
+    },
+    {
+      "title": "Getting Things Done",
+      "titleAlt": "Getting Things Done: The Art of Stress-Free Productivity",
+      "author": "David Allen",
+      "status": "read",
+      "rating": 5,
+      "date": "2024-12-05",
+      "comment": "The human brain is the best planning machine, but you need to trust and rely on an external system to assist the psychic RAM in single-threaded processing, otherwise even a bag of unthrown garbage will haunt your subconscious mind.",
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s27257299.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/1633.Getting_Things_Done",
+          "status": "read",
+          "rating": 5,
+          "date": "Dec 06, 2024"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1316569/",
+          "status": "read",
+          "rating": 5,
+          "date": "2024-12-05"
+        }
+      ]
+    },
+    {
+      "title": "Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+      "titleAlt": null,
+      "author": "Clear, James",
+      "status": "read",
+      "rating": 3,
+      "date": "Feb 12, 2024",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/40121378-atomic-habits",
+          "status": "read",
+          "rating": 3,
+          "date": "Feb 12, 2024"
+        }
+      ]
+    },
+    {
+      "title": "The Unfair Advantage: How You Already Have What It Takes to Succeed",
+      "titleAlt": null,
+      "author": "Ali, Ash",
+      "status": "read",
+      "rating": 4,
+      "date": "Sep 07, 2023",
+      "comment": "I finished this book in just two weeks than I ever imagined because I am interested in it and hope to find advantages to enhance self-esteem, which is in the S of MILES framework. The Unfair Advantages give me a new viewpoint of myself and my life journey. Every individual's unique life path can be their unfair advantage and the cornerstone of their startups. As for me, I do not intend to be an entrepreneur in the future, but everyone can invest in themself as each one is a valuable member of our society.",
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/50714359-the-unfair-advantage",
+          "status": "read",
+          "rating": 4,
+          "date": "Sep 07, 2023"
+        }
+      ]
+    },
+    {
+      "title": "追风筝的人",
+      "titleAlt": "The Kite Runner",
+      "author": "[美] 卡勒德·胡赛尼",
+      "status": "read",
+      "rating": 3,
+      "date": "2018-12-30",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1727290.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/77203.The_Kite_Runner",
+          "status": "read",
+          "rating": 3,
+          "date": "May 01, 2023"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1770782/",
+          "status": "read",
+          "rating": 5,
+          "date": "2018-12-30"
+        }
+      ]
+    },
+    {
+      "title": "李光耀观天下",
+      "titleAlt": "One Man's View of the World",
+      "author": "李光耀",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-01-09",
+      "comment": "Lee is undeniably a shining example of brilliant pragmatism, much like the admirable Chinese leader he references, Deng Xiaoping. His gratitude towards the constitutional and legitimate foundations laid by the British is palpable throughout this book. Singaporeans are truly fortunate to have had such a dedicated leader who transformed a mere outpost into a thriving metropolis, characterized by its efficient bureaucracy and equitable racial landscape. It's imperative to acknowledge that the remarkable achievements attained were a harmonious blend of both fortunate circumstances and the relentless determination of its people.",
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s28095832.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/18297494-one-man-s-view-of-the-world",
+          "status": "read",
+          "rating": 4,
+          "date": "Aug 07, 2023"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26413154/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-01-09"
+        }
+      ]
+    },
+    {
+      "title": "Word Power Made Easy",
+      "titleAlt": null,
+      "author": "Lewis, Norman",
+      "status": "read",
+      "rating": 4,
+      "date": "Jul 24, 2023",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/827597.Word_Power_Made_Easy",
+          "status": "read",
+          "rating": 4,
+          "date": "Jul 24, 2023"
+        }
+      ]
+    },
+    {
+      "title": "德米安",
+      "titleAlt": "Demian",
+      "author": "[德] 赫尔曼·黑塞",
+      "status": "read",
+      "rating": 3,
+      "date": "2026-12-06",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33646692.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/43609577-demian",
+          "status": "reading",
+          "rating": null,
+          "date": "May 17, 2026"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35060088/",
+          "status": "read",
+          "rating": 3,
+          "date": "2026-12-06"
+        }
+      ],
+      "statusConflict": {
+        "goodreads": "reading",
+        "douban": "read"
+      }
+    },
+    {
+      "title": "The Power of Now: A Guide to Spiritual Enlightenment",
+      "titleAlt": null,
+      "author": "Tolle, Eckhart",
+      "status": "reading",
+      "rating": null,
+      "date": "Sep 16, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/6708.The_Power_of_Now",
+          "status": "reading",
+          "rating": null,
+          "date": "Sep 16, 2025"
+        }
+      ]
+    },
+    {
+      "title": "Steppenwolf",
+      "titleAlt": null,
+      "author": "Hesse, Hermann",
+      "status": "to-read",
+      "rating": null,
+      "date": "May 09, 2026",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/16631.Steppenwolf",
+          "status": "to-read",
+          "rating": null,
+          "date": "May 09, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Trump: The Art of the Deal",
+      "titleAlt": null,
+      "author": "Trump, Donald J.",
+      "status": "to-read",
+      "rating": null,
+      "date": "Mar 23, 2026",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/1032.Trump",
+          "status": "to-read",
+          "rating": null,
+          "date": "Mar 23, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Why We Want You To Be Rich: Two Men, One Message",
+      "titleAlt": null,
+      "author": "Trump, Donald J.",
+      "status": "to-read",
+      "rating": null,
+      "date": "Mar 23, 2026",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/98897.Why_We_Want_You_To_Be_Rich",
+          "status": "to-read",
+          "rating": null,
+          "date": "Mar 23, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Build a Large Language Model",
+      "titleAlt": null,
+      "author": "Raschka, Sebastian",
+      "status": "to-read",
+      "rating": null,
+      "date": "Feb 08, 2026",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/209234015-build-a-large-language-model",
+          "status": "to-read",
+          "rating": null,
+          "date": "Feb 08, 2026"
+        }
+      ]
+    },
+    {
+      "title": "Allen Carr's Easy Way for Women to Stop Smoking",
+      "titleAlt": null,
+      "author": "Carr, Allen",
+      "status": "to-read",
+      "rating": null,
+      "date": "Jan 23, 2026",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/9320.Allen_Carr_s_Easy_Way_for_Women_to_Stop_Smoking",
+          "status": "to-read",
+          "rating": null,
+          "date": "Jan 23, 2026"
+        }
+      ]
+    },
+    {
+      "title": "鼠疫",
+      "titleAlt": "The Plague",
+      "author": "[法] 阿尔贝·加缪",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-07-09",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s27003191.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/11989.The_Plague",
+          "status": "to-read",
+          "rating": null,
+          "date": "Jan 23, 2026"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/24257229/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-07-09"
+        }
+      ],
+      "statusConflict": {
+        "goodreads": "to-read",
+        "douban": "read"
+      }
+    },
+    {
+      "title": "在轮下",
+      "titleAlt": "Beneath the Wheel",
+      "author": "[德] 赫尔曼·黑塞",
+      "status": "reading",
+      "rating": null,
+      "date": "2026-02-08",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34497352.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/25905.Beneath_the_Wheel",
+          "status": "to-read",
+          "rating": null,
+          "date": "Jan 23, 2026"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36145653/",
+          "status": "reading",
+          "rating": null,
+          "date": "2026-02-08"
+        }
+      ],
+      "statusConflict": {
+        "goodreads": "to-read",
+        "douban": "reading"
+      }
+    },
+    {
+      "title": "Don Quixote",
+      "titleAlt": null,
+      "author": "Cervantes Saavedra, Miguel de",
+      "status": "to-read",
+      "rating": null,
+      "date": "Dec 26, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/3836.Don_Quixote",
+          "status": "to-read",
+          "rating": null,
+          "date": "Dec 26, 2025"
+        }
+      ]
+    },
+    {
+      "title": "Crucial Conversations: Tools for Talking When Stakes are High",
+      "titleAlt": null,
+      "author": "Patterson, Kerry",
+      "status": "to-read",
+      "rating": null,
+      "date": "Sep 22, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/15014.Crucial_Conversations",
+          "status": "to-read",
+          "rating": null,
+          "date": "Sep 22, 2025"
+        }
+      ]
+    },
+    {
+      "title": "Invent and Wander: The Collected Writings of Jeff Bezos",
+      "titleAlt": null,
+      "author": "Bezos, Jeff",
+      "status": "to-read",
+      "rating": null,
+      "date": "Jul 27, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/54505323-invent-and-wander",
+          "status": "to-read",
+          "rating": null,
+          "date": "Jul 27, 2025"
+        }
+      ]
+    },
+    {
+      "title": "The Language of Emotions: What Your Feelings Are Trying to Tell You",
+      "titleAlt": null,
+      "author": "McLaren, Karla",
+      "status": "to-read",
+      "rating": null,
+      "date": "Jul 09, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/8048177-the-language-of-emotions",
+          "status": "to-read",
+          "rating": null,
+          "date": "Jul 09, 2025"
+        }
+      ]
+    },
+    {
+      "title": "Introduction to Algorithms",
+      "titleAlt": null,
+      "author": "Cormen, Thomas H.",
+      "status": "to-read",
+      "rating": null,
+      "date": "May 27, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/108986.Introduction_to_Algorithms",
+          "status": "to-read",
+          "rating": null,
+          "date": "May 27, 2025"
+        }
+      ]
+    },
+    {
+      "title": "Outliers: The Story of Success",
+      "titleAlt": null,
+      "author": "Gladwell, Malcolm",
+      "status": "to-read",
+      "rating": null,
+      "date": "May 07, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/3228917-outliers",
+          "status": "to-read",
+          "rating": null,
+          "date": "May 07, 2025"
+        }
+      ]
+    },
+    {
+      "title": "The Role of Deliberate Practice in the Acquisition of Expert Performance",
+      "titleAlt": null,
+      "author": "Ericsson, K. Anders",
+      "status": "to-read",
+      "rating": null,
+      "date": "Apr 30, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/48581741-the-role-of-deliberate-practice-in-the-acquisition-of-expert-performance",
+          "status": "to-read",
+          "rating": null,
+          "date": "Apr 30, 2025"
+        }
+      ]
+    },
+    {
+      "title": "Peak: Secrets from the New Science of Expertise",
+      "titleAlt": null,
+      "author": "Ericsson, K. Anders",
+      "status": "to-read",
+      "rating": null,
+      "date": "Apr 30, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/26312997-peak",
+          "status": "to-read",
+          "rating": null,
+          "date": "Apr 30, 2025"
+        }
+      ]
+    },
+    {
+      "title": "How to Become a Straight-A Student",
+      "titleAlt": null,
+      "author": "Newport, Cal",
+      "status": "to-read",
+      "rating": null,
+      "date": "Feb 08, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/253203.How_to_Become_a_Straight_A_Student",
+          "status": "to-read",
+          "rating": null,
+          "date": "Feb 08, 2025"
+        }
+      ]
+    },
+    {
+      "title": "The Snowball: Warren Buffett and the Business of Life",
+      "titleAlt": null,
+      "author": "Schroeder, Alice",
+      "status": "to-read",
+      "rating": null,
+      "date": "Jan 19, 2025",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/2054761.The_Snowball",
+          "status": "to-read",
+          "rating": null,
+          "date": "Jan 19, 2025"
+        }
+      ]
+    },
+    {
+      "title": "Code: The Hidden Language of Computer Hardware and Software",
+      "titleAlt": null,
+      "author": "Petzold, Charles",
+      "status": "to-read",
+      "rating": null,
+      "date": "Dec 02, 2024",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/44882.Code",
+          "status": "to-read",
+          "rating": null,
+          "date": "Dec 02, 2024"
+        }
+      ]
+    },
+    {
+      "title": "The Empathy Diaries: A Memoir",
+      "titleAlt": null,
+      "author": "Turkle, Sherry",
+      "status": "to-read",
+      "rating": null,
+      "date": "Nov 28, 2024",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/54072907-the-empathy-diaries",
+          "status": "to-read",
+          "rating": null,
+          "date": "Nov 28, 2024"
+        }
+      ]
+    },
+    {
+      "title": "Lost Connections: Uncovering the Real Causes of Depression - and the Unexpected Solutions",
+      "titleAlt": null,
+      "author": "Hari, Johann",
+      "status": "to-read",
+      "rating": null,
+      "date": "Oct 10, 2024",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/34921573-lost-connections",
+          "status": "to-read",
+          "rating": null,
+          "date": "Oct 10, 2024"
+        }
+      ]
+    },
+    {
+      "title": "Together: The Healing Power of Human Connection in a Sometimes Lonely World ― Surgeon General Vivek Murthy's NYT Bestselling Mental Health Book",
+      "titleAlt": null,
+      "author": "Murthy, Vivek",
+      "status": "to-read",
+      "rating": null,
+      "date": "Oct 10, 2024",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/61604770-together",
+          "status": "to-read",
+          "rating": null,
+          "date": "Oct 10, 2024"
+        }
+      ]
+    },
+    {
+      "title": "Nexus: A Brief History of Information Networks from the Stone Age to AI",
+      "titleAlt": null,
+      "author": "Harari, Yuval Noah",
+      "status": "to-read",
+      "rating": null,
+      "date": "Sep 19, 2024",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/204927599-nexus",
+          "status": "to-read",
+          "rating": null,
+          "date": "Sep 19, 2024"
+        }
+      ]
+    },
+    {
+      "title": "How to Read a Book",
+      "titleAlt": "How to Read a Book: The Classic Guide to Intelligent Reading",
+      "author": "Mortimer J. Adler、Charles Van Doren",
+      "status": "to-read",
+      "rating": 4,
+      "date": "2025-02-15",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s29524744.jpg",
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/567610.How_to_Read_a_Book",
+          "status": "to-read",
+          "rating": 4,
+          "date": "Aug 15, 2024"
+        },
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1383525/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-02-15"
+        }
+      ]
+    },
+    {
+      "title": "JavaScript: The Definitive Guide",
+      "titleAlt": null,
+      "author": "Flanagan, David",
+      "status": "to-read",
+      "rating": 4,
+      "date": "Feb 24, 2024",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/148050.JavaScript",
+          "status": "to-read",
+          "rating": 4,
+          "date": "Feb 24, 2024"
+        }
+      ]
+    },
+    {
+      "title": "Effective TypeScript: 62 Specific Ways to Improve Your TypeScript",
+      "titleAlt": null,
+      "author": "Vanderkam, Dan",
+      "status": "to-read",
+      "rating": null,
+      "date": "Oct 24, 2023",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/48570456-effective-typescript",
+          "status": "to-read",
+          "rating": null,
+          "date": "Oct 24, 2023"
+        }
+      ]
+    },
+    {
+      "title": "The Madness of Crowds: Gender, Race and Identity",
+      "titleAlt": null,
+      "author": "Murray, Douglas",
+      "status": "to-read",
+      "rating": null,
+      "date": "Sep 29, 2023",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/44667183-the-madness-of-crowds",
+          "status": "to-read",
+          "rating": null,
+          "date": "Sep 29, 2023"
+        }
+      ]
+    },
+    {
+      "title": "All About Words: An Adult Approach to Vocabulary Building",
+      "titleAlt": null,
+      "author": "Nurnberg, Maxwell",
+      "status": "to-read",
+      "rating": null,
+      "date": "Aug 28, 2023",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/10182483-all-about-words",
+          "status": "to-read",
+          "rating": null,
+          "date": "Aug 28, 2023"
+        }
+      ]
+    },
+    {
+      "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+      "titleAlt": null,
+      "author": "Martin, Robert C.",
+      "status": "to-read",
+      "rating": null,
+      "date": "Jul 24, 2023",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/3735293-clean-code",
+          "status": "to-read",
+          "rating": null,
+          "date": "Jul 24, 2023"
+        }
+      ]
+    },
+    {
+      "title": "Working in Public: The Making and Maintenance of Open Source Software",
+      "titleAlt": null,
+      "author": "Eghbal, Nadia",
+      "status": "to-read",
+      "rating": null,
+      "date": "Jul 24, 2023",
+      "comment": null,
+      "cover": null,
+      "sources": [
+        {
+          "name": "Goodreads",
+          "url": "https://www.goodreads.com/book/show/54140556-working-in-public",
+          "status": "to-read",
+          "rating": null,
+          "date": "Jul 24, 2023"
+        }
+      ]
+    },
+    {
+      "title": "涅朵奇卡",
+      "titleAlt": null,
+      "author": "陀思妥耶夫斯基",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-10-11",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34632192.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36504167/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-10-11"
+        }
+      ]
+    },
+    {
+      "title": "罪与罚",
+      "titleAlt": null,
+      "author": "[俄] 陀思妥耶夫斯基",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-06-11",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34711694.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/25887912/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-06-11"
+        }
+      ]
+    },
+    {
+      "title": "地下室手记",
+      "titleAlt": null,
+      "author": "[俄] 陀思妥耶夫斯基",
+      "status": "read",
+      "rating": 5,
+      "date": "2026-04-23",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s33627136.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/34826113/",
+          "status": "read",
+          "rating": 5,
+          "date": "2026-04-23"
+        }
+      ]
+    },
+    {
+      "title": "活出生命的意义",
+      "titleAlt": null,
+      "author": "[奥] 维克多·弗兰克",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-04-18",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s6235123.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/5330333/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-04-18"
+        }
+      ]
+    },
+    {
+      "title": "堕落论",
+      "titleAlt": null,
+      "author": "[日]坂口安吾",
+      "status": "read",
+      "rating": 3,
+      "date": "2026-04-03",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s32327217.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/30158992/",
+          "status": "read",
+          "rating": 3,
+          "date": "2026-04-03"
+        }
+      ]
+    },
+    {
+      "title": "他者的消失",
+      "titleAlt": null,
+      "author": "[德]韩炳哲、韓炳哲",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-03-30",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s33300501.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/33442258/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-03-30"
+        }
+      ]
+    },
+    {
+      "title": "倦怠社会",
+      "titleAlt": null,
+      "author": "[德] 韩炳哲",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-03-19",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33300502.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/33442259/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-03-19"
+        }
+      ]
+    },
+    {
+      "title": "会饮篇",
+      "titleAlt": null,
+      "author": "[古希腊] 柏拉图",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-03-12",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s25807032.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/21570668/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-03-12"
+        }
+      ]
+    },
+    {
+      "title": "潮骚",
+      "titleAlt": null,
+      "author": "[日]三岛由纪夫",
+      "status": "read",
+      "rating": null,
+      "date": "2026-03-11",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s3511607.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/3391246/",
+          "status": "read",
+          "rating": null,
+          "date": "2026-03-11"
+        }
+      ]
+    },
+    {
+      "title": "春雪",
+      "titleAlt": null,
+      "author": "[日] 三岛由纪夫",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-03-11",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s33790521.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35290865/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-03-11"
+        }
+      ]
+    },
+    {
+      "title": "我们生活在巨大的差距里",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "read",
+      "rating": 3,
+      "date": "2026-02-19",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s27999290.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26291216/",
+          "status": "read",
+          "rating": 3,
+          "date": "2026-02-19"
+        }
+      ]
+    },
+    {
+      "title": "心",
+      "titleAlt": null,
+      "author": "[日]夏目漱石",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-02-06",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s29432467.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/25720322/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-02-06"
+        }
+      ]
+    },
+    {
+      "title": "西西弗神话",
+      "titleAlt": null,
+      "author": "（法）阿尔贝·加缪",
+      "status": "read",
+      "rating": 4,
+      "date": "2026-01-01",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33778488.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35271657/",
+          "status": "read",
+          "rating": 4,
+          "date": "2026-01-01"
+        }
+      ]
+    },
+    {
+      "title": "千只鹤",
+      "titleAlt": null,
+      "author": "[日] 川端康成",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-12-22",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s28371548.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/24736900/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-12-22"
+        }
+      ]
+    },
+    {
+      "title": "伊豆的舞女",
+      "titleAlt": null,
+      "author": "[日] 川端康成",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-11-14",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1056010.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1005521/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-11-14"
+        }
+      ]
+    },
+    {
+      "title": "潮骚",
+      "titleAlt": null,
+      "author": "[日]三岛由纪夫",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-11-05",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s33832854.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35365849/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-11-05"
+        }
+      ]
+    },
+    {
+      "title": "iPhone手机摄影指南",
+      "titleAlt": null,
+      "author": "张鑫、赵华鹏",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-10-23",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34093170.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35701831/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-10-23"
+        }
+      ]
+    },
+    {
+      "title": "爱的饥渴",
+      "titleAlt": null,
+      "author": "[日]三岛由纪夫",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-10-08",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33832852.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35365847/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-10-08"
+        }
+      ]
+    },
+    {
+      "title": "假面的告白",
+      "titleAlt": null,
+      "author": "[日] 三岛由纪夫",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-09-20",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s33832851.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35365846/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-09-20"
+        }
+      ]
+    },
+    {
+      "title": "Rich Dad, Poor Dad",
+      "titleAlt": null,
+      "author": "Robert T. Kiyosaki、Sharon L. Lechter CPA",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-09-13",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s29531938.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1341506/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-09-13"
+        }
+      ]
+    },
+    {
+      "title": "明暗",
+      "titleAlt": null,
+      "author": "[日] 夏目漱石 人天兀鲁思 出品",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-08-31",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s33990591.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35080695/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-08-31"
+        }
+      ]
+    },
+    {
+      "title": "尘埃落定",
+      "titleAlt": null,
+      "author": "阿来",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-08-20",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34802556.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35051822/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-08-20"
+        }
+      ]
+    },
+    {
+      "title": "白鹿原",
+      "titleAlt": null,
+      "author": "陈忠实",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-08-18",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34777382.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/10564071/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-08-18"
+        }
+      ]
+    },
+    {
+      "title": "小狗钱钱",
+      "titleAlt": null,
+      "author": "[德] 博多·舍费尔",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-08-01",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33789389.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35295592/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-08-01"
+        }
+      ]
+    },
+    {
+      "title": "变形记",
+      "titleAlt": null,
+      "author": "[奥地利] 弗朗茨·卡夫卡",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-07-21",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33760818.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35096299/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-07-21"
+        }
+      ]
+    },
+    {
+      "title": "The Ego and the Id",
+      "titleAlt": null,
+      "author": "Sigmund Freud、James Strachey、Peter Gay",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-07-08",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s27040931.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/2514307/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-07-08"
+        }
+      ]
+    },
+    {
+      "title": "恶心",
+      "titleAlt": null,
+      "author": "[法] 让-保尔·萨特",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-07-01",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34712439.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36557107/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-07-01"
+        }
+      ]
+    },
+    {
+      "title": "我的精神家园",
+      "titleAlt": null,
+      "author": "王小波",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-06-29",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s29609541.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/27156834/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-06-29"
+        }
+      ]
+    },
+    {
+      "title": "沉默的大多数",
+      "titleAlt": null,
+      "author": "王小波",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-06-14",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s29419068.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/27013716/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-06-14"
+        }
+      ]
+    },
+    {
+      "title": "当我谈跑步时我谈些什么",
+      "titleAlt": null,
+      "author": "[日] 村上春树",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-06-02",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s3507580.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/3369600/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-06-02"
+        }
+      ]
+    },
+    {
+      "title": "一只特立独行的猪",
+      "titleAlt": null,
+      "author": "王小波",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-05-23",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s29419061.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/27013708/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-05-23"
+        }
+      ]
+    },
+    {
+      "title": "彷徨",
+      "titleAlt": null,
+      "author": "鲁迅",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-05-06",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34099293.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1449348/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-05-06"
+        }
+      ]
+    },
+    {
+      "title": "呐喊",
+      "titleAlt": null,
+      "author": "鲁迅",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-04-24",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34099286.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1449351/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-04-24"
+        }
+      ]
+    },
+    {
+      "title": "阿Q正传",
+      "titleAlt": null,
+      "author": "鲁迅",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-04-21",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s28314667.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26639614/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-04-21"
+        }
+      ]
+    },
+    {
+      "title": "怦然心动的人生整理魔法",
+      "titleAlt": null,
+      "author": "[日] 近藤麻理惠",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-04-16",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s24607181.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/10747883/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-04-16"
+        }
+      ]
+    },
+    {
+      "title": "文城",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-04-02",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33834057.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35335514/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-04-02"
+        }
+      ]
+    },
+    {
+      "title": "病隙碎笔",
+      "titleAlt": null,
+      "author": "史铁生",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-03-22",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s29358614.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/20476928/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-03-22"
+        }
+      ]
+    },
+    {
+      "title": "雪国",
+      "titleAlt": null,
+      "author": "[日] 川端康成",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-03-09",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34667686.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35818897/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-03-09"
+        }
+      ]
+    },
+    {
+      "title": "金阁寺",
+      "titleAlt": null,
+      "author": "[日] 三岛由纪夫",
+      "status": "read",
+      "rating": 4,
+      "date": "2025-03-01",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s3511590.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/3391248/",
+          "status": "read",
+          "rating": 4,
+          "date": "2025-03-01"
+        }
+      ]
+    },
+    {
+      "title": "史铁生散文",
+      "titleAlt": null,
+      "author": "史铁生",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-02-21",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s23578859.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/2058479/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-02-21"
+        }
+      ]
+    },
+    {
+      "title": "Out of Touch: How to Survive an Intimacy Famine",
+      "titleAlt": null,
+      "author": "Michelle Drouin",
+      "status": "read",
+      "rating": 2,
+      "date": "2025-02-15",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34681712.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36609121/",
+          "status": "read",
+          "rating": 2,
+          "date": "2025-02-15"
+        }
+      ]
+    },
+    {
+      "title": "祝福",
+      "titleAlt": null,
+      "author": "鲁迅",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-02-15",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s1159924.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1157003/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-02-15"
+        }
+      ]
+    },
+    {
+      "title": "孔乙己",
+      "titleAlt": null,
+      "author": "鲁迅 原著 程十髮 繪畫",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-02-15",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s7030493.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/6872620/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-02-15"
+        }
+      ]
+    },
+    {
+      "title": "古都",
+      "titleAlt": null,
+      "author": "[日本] 川端康成",
+      "status": "read",
+      "rating": 3,
+      "date": "2025-02-15",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s27219149.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/25788092/",
+          "status": "read",
+          "rating": 3,
+          "date": "2025-02-15"
+        }
+      ]
+    },
+    {
+      "title": "我与地坛",
+      "titleAlt": null,
+      "author": "史铁生",
+      "status": "read",
+      "rating": 5,
+      "date": "2025-01-12",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s35435848.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/5910656/",
+          "status": "read",
+          "rating": 5,
+          "date": "2025-01-12"
+        }
+      ]
+    },
+    {
+      "title": "南京大屠杀",
+      "titleAlt": null,
+      "author": "[美]张纯如（Iris Chang）",
+      "status": "read",
+      "rating": 5,
+      "date": "2021-12-05",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s28297426.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26545308/",
+          "status": "read",
+          "rating": 5,
+          "date": "2021-12-05"
+        }
+      ]
+    },
+    {
+      "title": "挪威的森林",
+      "titleAlt": null,
+      "author": "[日] 村上春树",
+      "status": "read",
+      "rating": 4,
+      "date": "2021-05-20",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1228930.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1046265/",
+          "status": "read",
+          "rating": 4,
+          "date": "2021-05-20"
+        }
+      ]
+    },
+    {
+      "title": "剑桥国际英语语音教程",
+      "titleAlt": null,
+      "author": "Ann Baker",
+      "status": "read",
+      "rating": 5,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s6048677.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/3863393/",
+          "status": "read",
+          "rating": 5,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "平凡的世界",
+      "titleAlt": null,
+      "author": "路遥",
+      "status": "read",
+      "rating": 5,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s8865866.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/10517238/",
+          "status": "read",
+          "rating": 5,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "在细雨中呼喊",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "read",
+      "rating": 3,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s1336441.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1082138/",
+          "status": "read",
+          "rating": 3,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "兄弟",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "read",
+      "rating": 5,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s24936189.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/20441957/",
+          "status": "read",
+          "rating": 5,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "透明的红萝卜",
+      "titleAlt": null,
+      "author": "莫言",
+      "status": "read",
+      "rating": 3,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s1167505.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1005411/",
+          "status": "read",
+          "rating": 3,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "蛙",
+      "titleAlt": null,
+      "author": "莫言",
+      "status": "read",
+      "rating": 4,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s4104535.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/4169424/",
+          "status": "read",
+          "rating": 4,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "生死疲劳",
+      "titleAlt": null,
+      "author": "莫言",
+      "status": "read",
+      "rating": 4,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s5743437.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1465007/",
+          "status": "read",
+          "rating": 4,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "檀香刑",
+      "titleAlt": null,
+      "author": "莫言",
+      "status": "read",
+      "rating": 4,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1073110.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1043485/",
+          "status": "read",
+          "rating": 4,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "丰乳肥臀",
+      "titleAlt": null,
+      "author": "莫言",
+      "status": "read",
+      "rating": 4,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1102803.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1010349/",
+          "status": "read",
+          "rating": 4,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "红高粱家族",
+      "titleAlt": null,
+      "author": "莫言",
+      "status": "read",
+      "rating": 5,
+      "date": "2021-01-27",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s25996415.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1058360/",
+          "status": "read",
+          "rating": 5,
+          "date": "2021-01-27"
+        }
+      ]
+    },
+    {
+      "title": "人间失格",
+      "titleAlt": null,
+      "author": "太宰治",
+      "status": "read",
+      "rating": 4,
+      "date": "2020-10-25",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s6100756.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/4011670/",
+          "status": "read",
+          "rating": 4,
+          "date": "2020-10-25"
+        }
+      ]
+    },
+    {
+      "title": "黄昏里的男孩",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "read",
+      "rating": 5,
+      "date": "2020-08-21",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1258763.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1041912/",
+          "status": "read",
+          "rating": 5,
+          "date": "2020-08-21"
+        }
+      ]
+    },
+    {
+      "title": "月亮和六便士",
+      "titleAlt": null,
+      "author": "[英] 毛姆",
+      "status": "read",
+      "rating": 3,
+      "date": "2020-08-21",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s2659208.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1858513/",
+          "status": "read",
+          "rating": 3,
+          "date": "2020-08-21"
+        }
+      ]
+    },
+    {
+      "title": "1984",
+      "titleAlt": null,
+      "author": "[英] 乔治·奥威尔",
+      "status": "read",
+      "rating": 5,
+      "date": "2020-07-22",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s6166716.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/4820710/",
+          "status": "read",
+          "rating": 5,
+          "date": "2020-07-22"
+        }
+      ]
+    },
+    {
+      "title": "撒哈拉的故事",
+      "titleAlt": null,
+      "author": "三毛",
+      "status": "read",
+      "rating": 4,
+      "date": "2020-07-01",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1369343.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1060068/",
+          "status": "read",
+          "rating": 4,
+          "date": "2020-07-01"
+        }
+      ]
+    },
+    {
+      "title": "白夜行",
+      "titleAlt": null,
+      "author": "[日] 东野圭吾",
+      "status": "read",
+      "rating": 5,
+      "date": "2020-07-01",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s24514468.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/10554308/",
+          "status": "read",
+          "rating": 5,
+          "date": "2020-07-01"
+        }
+      ]
+    },
+    {
+      "title": "乖，摸摸头",
+      "titleAlt": null,
+      "author": "大冰",
+      "status": "read",
+      "rating": 2,
+      "date": "2020-03-25",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s27466554.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/25984204/",
+          "status": "read",
+          "rating": 2,
+          "date": "2020-03-25"
+        }
+      ]
+    },
+    {
+      "title": "我与地坛",
+      "titleAlt": null,
+      "author": "史铁生",
+      "status": "read",
+      "rating": 5,
+      "date": "2020-03-24",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1151479.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1209899/",
+          "status": "read",
+          "rating": 5,
+          "date": "2020-03-24"
+        }
+      ]
+    },
+    {
+      "title": "娱乐至死",
+      "titleAlt": null,
+      "author": "[美] 尼尔·波兹曼",
+      "status": "read",
+      "rating": 4,
+      "date": "2020-01-30",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s6776106.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1062193/",
+          "status": "read",
+          "rating": 4,
+          "date": "2020-01-30"
+        }
+      ]
+    },
+    {
+      "title": "積存時間的生活",
+      "titleAlt": null,
+      "author": "津端修一、津端英子",
+      "status": "read",
+      "rating": 5,
+      "date": "2020-01-23",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s27980506.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26298264/",
+          "status": "read",
+          "rating": 5,
+          "date": "2020-01-23"
+        }
+      ]
+    },
+    {
+      "title": "黄金时代",
+      "titleAlt": null,
+      "author": "王小波",
+      "status": "read",
+      "rating": 4,
+      "date": "2019-10-06",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1076372.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1089243/",
+          "status": "read",
+          "rating": 4,
+          "date": "2019-10-06"
+        }
+      ]
+    },
+    {
+      "title": "灿烂千阳",
+      "titleAlt": null,
+      "author": "[美] 卡勒德·胡赛尼",
+      "status": "read",
+      "rating": 3,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s2651394.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/2143732/",
+          "status": "read",
+          "rating": 3,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "茶花女",
+      "titleAlt": null,
+      "author": "小仲马",
+      "status": "read",
+      "rating": 4,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1008927.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1013380/",
+          "status": "read",
+          "rating": 4,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "白鹿原",
+      "titleAlt": null,
+      "author": "陈忠实",
+      "status": "read",
+      "rating": 4,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s9137567.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1085799/",
+          "status": "read",
+          "rating": 4,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "月亮与六便士",
+      "titleAlt": null,
+      "author": "[英] 威廉·萨默塞特·毛姆",
+      "status": "read",
+      "rating": 3,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s29634528.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26954760/",
+          "status": "read",
+          "rating": 3,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "三国演义（全二册）",
+      "titleAlt": null,
+      "author": "[明] 罗贯中",
+      "status": "read",
+      "rating": 5,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1024407.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1019568/",
+          "status": "read",
+          "rating": 5,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "骆驼祥子",
+      "titleAlt": null,
+      "author": "老舍",
+      "status": "read",
+      "rating": 4,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1146040.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1043815/",
+          "status": "read",
+          "rating": 4,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "鲁滨逊漂流记",
+      "titleAlt": null,
+      "author": "[英] 笛福",
+      "status": "read",
+      "rating": 4,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s1242786.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1016003/",
+          "status": "read",
+          "rating": 4,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "穆斯林的葬礼",
+      "titleAlt": null,
+      "author": "霍达",
+      "status": "read",
+      "rating": 4,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s1790771.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1082334/",
+          "status": "read",
+          "rating": 4,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "撒哈拉的故事",
+      "titleAlt": null,
+      "author": "三毛",
+      "status": "read",
+      "rating": 4,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s3563113.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1361264/",
+          "status": "read",
+          "rating": 4,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "我们仨",
+      "titleAlt": null,
+      "author": "杨绛",
+      "status": "read",
+      "rating": 3,
+      "date": "2019-09-26",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1015872.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1023045/",
+          "status": "read",
+          "rating": 3,
+          "date": "2019-09-26"
+        }
+      ]
+    },
+    {
+      "title": "硅谷之火",
+      "titleAlt": null,
+      "author": "保罗.弗赖伯格、迈克尔.斯韦因",
+      "status": "read",
+      "rating": 3,
+      "date": "2019-06-25",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s3213246.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1072313/",
+          "status": "read",
+          "rating": 3,
+          "date": "2019-06-25"
+        }
+      ]
+    },
+    {
+      "title": "菊与刀",
+      "titleAlt": null,
+      "author": "[美]鲁思・本尼迪克特",
+      "status": "read",
+      "rating": 4,
+      "date": "2019-06-25",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s9140593.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1022238/",
+          "status": "read",
+          "rating": 4,
+          "date": "2019-06-25"
+        }
+      ]
+    },
+    {
+      "title": "小狗钱钱",
+      "titleAlt": null,
+      "author": "[德] 博多·舍费尔",
+      "status": "read",
+      "rating": 5,
+      "date": "2019-06-23",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s6530133.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/3576486/",
+          "status": "read",
+          "rating": 5,
+          "date": "2019-06-23"
+        }
+      ]
+    },
+    {
+      "title": "万历十五年",
+      "titleAlt": null,
+      "author": "[美] 黄仁宇",
+      "status": "read",
+      "rating": 5,
+      "date": "2019-01-05",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s1800355.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1041482/",
+          "status": "read",
+          "rating": 5,
+          "date": "2019-01-05"
+        }
+      ]
+    },
+    {
+      "title": "活着",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "read",
+      "rating": 5,
+      "date": "2018-12-31",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s23836852.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1082154/",
+          "status": "read",
+          "rating": 5,
+          "date": "2018-12-31"
+        }
+      ]
+    },
+    {
+      "title": "许三观卖血记",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "read",
+      "rating": 5,
+      "date": "2018-12-31",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s1074291.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1029791/",
+          "status": "read",
+          "rating": 5,
+          "date": "2018-12-31"
+        }
+      ]
+    },
+    {
+      "title": "狼图腾",
+      "titleAlt": null,
+      "author": "姜戎",
+      "status": "read",
+      "rating": 4,
+      "date": "2018-12-31",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1466042.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1022060/",
+          "status": "read",
+          "rating": 4,
+          "date": "2018-12-31"
+        }
+      ]
+    },
+    {
+      "title": "明朝那些事儿.第1部 洪武大帝",
+      "titleAlt": null,
+      "author": "当年明月",
+      "status": "read",
+      "rating": 4,
+      "date": "2018-12-31",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1872653.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1873231/",
+          "status": "read",
+          "rating": 4,
+          "date": "2018-12-31"
+        }
+      ]
+    },
+    {
+      "title": "天才在左 疯子在右",
+      "titleAlt": null,
+      "author": "高铭",
+      "status": "read",
+      "rating": 4,
+      "date": "2018-12-31",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s6340977.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/4242172/",
+          "status": "read",
+          "rating": 4,
+          "date": "2018-12-31"
+        }
+      ]
+    },
+    {
+      "title": "平凡的世界（全三部）",
+      "titleAlt": null,
+      "author": "路遥",
+      "status": "read",
+      "rating": 5,
+      "date": "2018-12-30",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s1144911.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1200840/",
+          "status": "read",
+          "rating": 5,
+          "date": "2018-12-30"
+        }
+      ]
+    },
+    {
+      "title": "活着",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "read",
+      "rating": 5,
+      "date": "2018-12-30",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s29869926.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/4913064/",
+          "status": "read",
+          "rating": 5,
+          "date": "2018-12-30"
+        }
+      ]
+    },
+    {
+      "title": "百年孤独",
+      "titleAlt": null,
+      "author": "[哥伦比亚] 加西亚·马尔克斯",
+      "status": "read",
+      "rating": 4,
+      "date": "2018-12-30",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s27237850.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/6082808/",
+          "status": "read",
+          "rating": 4,
+          "date": "2018-12-30"
+        }
+      ]
+    },
+    {
+      "title": "白夜行",
+      "titleAlt": null,
+      "author": "[日] 东野圭吾",
+      "status": "read",
+      "rating": 5,
+      "date": "2018-12-30",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s4610502.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/3259440/",
+          "status": "read",
+          "rating": 5,
+          "date": "2018-12-30"
+        }
+      ]
+    },
+    {
+      "title": "小王子",
+      "titleAlt": null,
+      "author": "[法] 安东尼·德·圣-埃克苏佩里",
+      "status": "read",
+      "rating": 5,
+      "date": "2018-12-30",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s1237549.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1084336/",
+          "status": "read",
+          "rating": 5,
+          "date": "2018-12-30"
+        }
+      ]
+    },
+    {
+      "title": "解忧杂货店",
+      "titleAlt": null,
+      "author": "[日] 东野圭吾",
+      "status": "read",
+      "rating": 4,
+      "date": "2018-12-30",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s27264181.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/25862578/",
+          "status": "read",
+          "rating": 4,
+          "date": "2018-12-30"
+        }
+      ]
+    },
+    {
+      "title": "原则",
+      "titleAlt": null,
+      "author": "[美] 瑞·达利欧",
+      "status": "reading",
+      "rating": null,
+      "date": "2026-12-10",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34091938.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35732136/",
+          "status": "reading",
+          "rating": null,
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "title": "仲夏之死",
+      "titleAlt": null,
+      "author": "[日]三岛由纪夫",
+      "status": "reading",
+      "rating": null,
+      "date": "2026-05-14",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33832859.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35365854/",
+          "status": "reading",
+          "rating": null,
+          "date": "2026-05-14"
+        }
+      ]
+    },
+    {
+      "title": "一句顶一万句",
+      "titleAlt": null,
+      "author": "刘震云",
+      "status": "reading",
+      "rating": null,
+      "date": "2026-02-19",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34289066.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36062390/",
+          "status": "reading",
+          "rating": null,
+          "date": "2026-02-19"
+        }
+      ]
+    },
+    {
+      "title": "春雪",
+      "titleAlt": null,
+      "author": "[日] 三岛由纪夫",
+      "status": "reading",
+      "rating": null,
+      "date": "2026-01-07",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33912312.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35271459/",
+          "status": "reading",
+          "rating": null,
+          "date": "2026-01-07"
+        }
+      ]
+    },
+    {
+      "title": "やがて君になる 佐伯沙弥香について",
+      "titleAlt": null,
+      "author": "入間人間（著者）、仲谷鳰（イラスト）、[日本] 入间人间",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-07-27",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s29912571.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/30347532/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-07-27"
+        }
+      ]
+    },
+    {
+      "title": "卡拉马佐夫兄弟",
+      "titleAlt": null,
+      "author": "[俄]陀思妥耶夫斯基",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-05-14",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34711695.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/25887924/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-05-14"
+        }
+      ]
+    },
+    {
+      "title": "第二天：金钱进化论",
+      "titleAlt": null,
+      "author": "方言",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-05-14",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s35477915.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/38417876/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-05-14"
+        }
+      ]
+    },
+    {
+      "title": "魔山",
+      "titleAlt": null,
+      "author": "[德] 托马斯·曼",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-04-29",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s35266670.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/37445809/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-04-29"
+        }
+      ]
+    },
+    {
+      "title": "理想国",
+      "titleAlt": null,
+      "author": "[古希腊] 柏拉图",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-04-11",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34157889.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1004821/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-04-11"
+        }
+      ]
+    },
+    {
+      "title": "平面国",
+      "titleAlt": null,
+      "author": "[英] 埃德温·A·艾勃特",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-04-11",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33710398.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35170896/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-04-11"
+        }
+      ]
+    },
+    {
+      "title": "爱欲之死",
+      "titleAlt": null,
+      "author": "[德] 韩炳哲、韓炳哲",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-03-19",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s30012727.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/30389924/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-03-19"
+        }
+      ]
+    },
+    {
+      "title": "景观社会",
+      "titleAlt": null,
+      "author": "（法）德波",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-02-26",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s1646385.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1775264/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-02-26"
+        }
+      ]
+    },
+    {
+      "title": "纳瓦尔宝典",
+      "titleAlt": null,
+      "author": "[美] 埃里克·乔根森",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-02-19",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34241855.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35876121/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-02-19"
+        }
+      ]
+    },
+    {
+      "title": "未来简史",
+      "titleAlt": null,
+      "author": "[以色列] 尤瓦尔·赫拉利",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-12-23",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34207642.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/26943161/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-12-23"
+        }
+      ]
+    },
+    {
+      "title": "美与暴烈",
+      "titleAlt": null,
+      "author": "[英] 亨利·斯各特·斯托克斯",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-10-22",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33597630.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/34897115/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-10-22"
+        }
+      ]
+    },
+    {
+      "title": "天人五衰",
+      "titleAlt": null,
+      "author": "[日] 三岛由纪夫",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-10-22",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33912317.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35271460/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-10-22"
+        }
+      ]
+    },
+    {
+      "title": "丰饶之海（上下）",
+      "titleAlt": null,
+      "author": "[日] 三岛由纪夫",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-10-05",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s1078614.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1091904/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-10-05"
+        }
+      ]
+    },
+    {
+      "title": "掌控：重启不疲惫、不焦虑的人生（经典修订版）",
+      "titleAlt": null,
+      "author": "张展晖",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-09-21",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34903488.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36952996/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-09-21"
+        }
+      ]
+    },
+    {
+      "title": "區判",
+      "titleAlt": null,
+      "author": "皮耶.布赫迪厄(Pierre Bourdieu)",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-09-21",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34544815.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36317738/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-09-21"
+        }
+      ]
+    },
+    {
+      "title": "现实一种",
+      "titleAlt": null,
+      "author": "余华",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-09-17",
+      "comment": null,
+      "cover": "https://img2.doubanio.com/view/subject/s/public/s24641371.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/20406553/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-09-17"
+        }
+      ]
+    },
+    {
+      "title": "続 明暗",
+      "titleAlt": null,
+      "author": "水村美苗",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-08-31",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34700792.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36650268/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-08-31"
+        }
+      ]
+    },
+    {
+      "title": "如何假装读过一百本名著 : 伪文青实用指南",
+      "titleAlt": null,
+      "author": "[加] 约翰·阿特金森 编绘",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-08-27",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s33814934.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/35319723/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-08-27"
+        }
+      ]
+    },
+    {
+      "title": "统计学习方法 (第2版)",
+      "titleAlt": null,
+      "author": "李航",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-08-24",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s33778163.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/33437381/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-08-24"
+        }
+      ]
+    },
+    {
+      "title": "我是猫",
+      "titleAlt": null,
+      "author": "[日]夏目漱石",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-08-15",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s2507284.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/2046977/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-08-15"
+        }
+      ]
+    },
+    {
+      "title": "学会闲聊",
+      "titleAlt": null,
+      "author": "(日)森优子",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-07-09",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s34835366.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36833597/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-07-09"
+        }
+      ]
+    },
+    {
+      "title": "浮士德",
+      "titleAlt": null,
+      "author": "[德]歌德",
+      "status": "to-read",
+      "rating": null,
+      "date": "2025-02-15",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s34527800.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/36282838/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2025-02-15"
+        }
+      ]
+    },
+    {
+      "title": "李尔王",
+      "titleAlt": null,
+      "author": "[英]威廉·莎士比亚",
+      "status": "to-read",
+      "rating": null,
+      "date": "2024-12-27",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s27143062.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/25773582/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2024-12-27"
+        }
+      ]
+    },
+    {
+      "title": "怎样写作",
+      "titleAlt": null,
+      "author": "叶圣陶",
+      "status": "to-read",
+      "rating": null,
+      "date": "2024-12-19",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s2724119.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/2261591/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2024-12-19"
+        }
+      ]
+    },
+    {
+      "title": "家庭、私有制和国家的起源",
+      "titleAlt": null,
+      "author": "恩格斯",
+      "status": "to-read",
+      "rating": null,
+      "date": "2021-07-02",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s2133573.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/1247769/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2021-07-02"
+        }
+      ]
+    },
+    {
+      "title": "堕落论",
+      "titleAlt": null,
+      "author": "[日]坂口安吾",
+      "status": "to-read",
+      "rating": null,
+      "date": "2021-01-14",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s32518900.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/33384247/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2021-01-14"
+        }
+      ]
+    },
+    {
+      "title": "经济学原理（第5版）",
+      "titleAlt": null,
+      "author": "[美] N.格里高利·曼昆",
+      "status": "to-read",
+      "rating": null,
+      "date": "2019-12-28",
+      "comment": null,
+      "cover": "https://img9.doubanio.com/view/subject/s/public/s3802186.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/3719533/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2019-12-28"
+        }
+      ]
+    },
+    {
+      "title": "艺术的故事",
+      "titleAlt": null,
+      "author": "[英] 贡布里希",
+      "status": "to-read",
+      "rating": null,
+      "date": "2019-12-28",
+      "comment": null,
+      "cover": "https://img3.doubanio.com/view/subject/s/public/s3219163.jpg",
+      "sources": [
+        {
+          "name": "豆瓣",
+          "url": "https://book.douban.com/subject/3162991/",
+          "status": "to-read",
+          "rating": null,
+          "date": "2019-12-28"
+        }
+      ]
+    }
+  ]
+}
