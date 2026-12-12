@@ -5,8 +5,13 @@ import Book from '../components/Book.astro';
 const labels = { all: '全部', reading: '在读', read: '读过', 'to-read': '想读' };
 const counts = { all: catalog.books.length, reading: 0, read: 0, 'to-read': 0 };
 for (const book of catalog.books) counts[book.status as keyof typeof counts]++;
-const date = (value: string | null) => value ? Date.parse(value.split(';')[0]) || 0 : 0;
-const books = [...catalog.books].sort((a, b) => date(b.date) - date(a.date));
+function shelfDate(value: string | null) {
+  const first = value?.split(';')[0].trim();
+  if (!first) return 0;
+  const midnight = /^\d{4}-\d{2}-\d{2}$/.test(first) ? first + 'T00:00:00Z' : first + ' 00:00:00 GMT';
+  return Date.parse(midnight) || 0;
+}
+const books = [...catalog.books].sort((a, b) => shelfDate(b.date) - shelfDate(a.date));
 const blog = 'https://flynncao.uk';
 ---
 <!doctype html>
