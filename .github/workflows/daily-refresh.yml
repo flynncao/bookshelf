@@ -32,18 +32,23 @@ jobs:
           node-version: '24'
           package-manager-cache: false
       - run: python -m pip install -r requirements.txt
-      - run: python scripts/test_refresh.py
+      - run: python -m unittest discover -s scripts
+      - name: Refresh Goodreads shelf
+        continue-on-error: true
+        env:
+          GOODREADS_COOKIES: ${{ secrets.GOODREADS_COOKIES }}
+        run: python scripts/refresh_goodreads.py
       - run: python scripts/refresh.py
       - run: python scripts/cache_covers.py
       - run: node scripts/check.mjs
       - name: Publish changed snapshot
         id: snapshot
         run: |
-          git add -- data/catalog.json public/covers
+          git add -- data/goodreads.json data/catalog.json public/covers
           if ! git diff --cached --quiet; then
             git config user.name Majimay
             git config user.email realflynncao@gmail.com
-            git commit -m "Refresh Douban shelves and catalog snapshot"
+            git commit -m "Refresh bookshelf data and covers"
             git push origin HEAD:refs/heads/main
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
