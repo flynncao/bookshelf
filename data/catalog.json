@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T05:59:14+00:00",
+  "updated": "2026-12-13T06:09:52+00:00",
   "books": [
     {
       "title": "Siddhartha",
@@ -387,17 +387,17 @@
       "titleAlt": "Demian",
       "author": "[德] 赫尔曼·黑塞",
       "status": "to-read",
-      "rating": null,
+      "rating": 3,
       "date": "2026-12-13",
-      "comment": null,
+      "comment": "Honestly, I’m a bit tired of Hesse‘s overly philosophical style. While the Freud-inspired symbolism and the ”three stages of transformation“ are clear, the novel lacks a solid philosophical grounding. The core message—”to be reborn, one must break their egg, the egg is the world“—is powerful, though it is rarely achievable in real life. The constant reliance on abstract, imaginary elements makes me frustrated. I resonated with the author in some chapters, though not in others. This will probably be the last Hesse book I read.",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s33646692.jpg",
       "sources": [
         {
           "name": "Goodreads",
           "url": "https://www.goodreads.com/book/show/43609577-demian",
-          "status": "reading",
-          "rating": null,
-          "date": "May 17, 2026",
+          "status": "read",
+          "rating": 3,
+          "date": "Dec 06, 2026",
           "tags": []
         },
         {
@@ -410,7 +410,7 @@
         }
       ],
       "statusConflict": {
-        "goodreads": "reading",
+        "goodreads": "read",
         "douban": "to-read"
       }
     },
