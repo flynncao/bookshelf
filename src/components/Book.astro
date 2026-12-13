@@ -30,8 +30,8 @@ const average = first?.rating != null && second?.rating != null ? (first.rating 
       {average !== null && <span class="average">平均评分 <strong>{average}/5</strong></span>}
     </p>
     {readings.length > 0
-      ? <ol class:list={['readings', { paired: readings.length > 1 }]} aria-label="已读记录">
-          {readings.map(reading => <li class="reading">
+      ? <div class:list={['readings', { paired: readings.length > 1 }]} aria-label="已读记录">
+          {readings.map(reading => <div class="reading">
             <div class="reading-meta">
               <a class="reading-source" href={reading.url}>{reading.name === '豆瓣' ? '豆瓣已读' : 'Goodreads 已读'}</a>
               {reading.rating != null && <span class="score" aria-label={`评分 ${reading.rating} / 5`}><span aria-hidden="true">★</span> {reading.rating}/5</span>}
@@ -41,8 +41,8 @@ const average = first?.rating != null && second?.rating != null ? (first.rating 
               </span>}
             </div>
             {reading.comment && <Review comment={reading.comment} />}
-          </li>)}
-        </ol>
+          </div>)}
+        </div>
       : <>
           <div class="badges">
             <span class={'badge status-' + book.status}>{labels[book.status]}</span>

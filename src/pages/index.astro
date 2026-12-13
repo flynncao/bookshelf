@@ -1,7 +1,14 @@
 ---
+import { createHash } from 'node:crypto';
+import { readFileSync } from 'node:fs';
 import catalog from '../../data/catalog.json';
 import Book from '../components/Book.astro';
 import { dateStamp, shelfEntry } from '../lib/readings';
+
+const cssHash = createHash('sha256')
+  .update(readFileSync(new URL('../../public/bookshelf.css', import.meta.url)))
+  .digest('hex')
+  .slice(0, 8);
 
 const labels = { all: '全部', reading: '在读', read: '读过', 'to-read': '想读' };
 const books = catalog.books.map(shelfEntry).sort((a, b) => (dateStamp(b.date) || 0) - (dateStamp(a.date) || 0));
@@ -21,7 +28,7 @@ const blog = 'https://flynncao.uk';
     <link rel="canonical" href="https://books.flynncao.uk/" />
     <link rel="icon" href="./favicon.ico" />
     <link rel="stylesheet" href="./fonts.css" />
-    <link rel="stylesheet" href="./bookshelf.css" />
+    <link rel="stylesheet" href={`./bookshelf.css?v=${cssHash}`} />
     <script is:inline>
       document.documentElement.classList.add('js');
     </script>
