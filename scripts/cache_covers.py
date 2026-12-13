@@ -39,6 +39,8 @@ def main():
             missed += 1
         time.sleep(0.2)
     print(f"{len(list(COVERS.glob('*.jpg')))} covers cached, {missed} unavailable.")
+    if missed:
+        raise SystemExit("Could not cache every referenced Douban cover.")
 
 
 if __name__ == "__main__":

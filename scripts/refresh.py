@@ -46,12 +46,20 @@ def parse_row(row, status):
 
 
 def fetch(url):
-    response = requests.get(url, timeout=20, allow_redirects=False,
-                            headers={"User-Agent": "Mozilla/5.0", "Referer": "https://book.douban.com/"})
-    if response.status_code != 200:
-        raise ValueError(f"Public Douban shelf returned HTTP {response.status_code}")
-    time.sleep(1)
-    return response.content
+    for retry_delay in (6, 12, None):
+        try:
+            response = requests.get(url, timeout=20, allow_redirects=False,
+                                    headers={"User-Agent": "Mozilla/5.0", "Referer": "https://book.douban.com/"})
+        except (requests.Timeout, requests.ConnectionError):
+            if retry_delay is None:
+                raise
+        else:
+            if response.status_code == 200:
+                time.sleep(1)
+                return response.content
+            if retry_delay is None or response.status_code not in (302, 403, 429, 500, 502, 503, 504):
+                raise ValueError(f"Public Douban shelf returned HTTP {response.status_code}")
+        time.sleep(retry_delay)
 
 
 def collect_shelf(slug, previous, load=fetch):
@@ -66,7 +74,7 @@ def collect_shelf(slug, previous, load=fetch):
             raise ValueError(f"Missing or changed shelf heading for {slug}")
         total = int(heading[1])
         rows = soup.select(".interest-list .subject-item")
-        if len(rows) > 15 or (total and not rows):
+        if len(rows) > min(15, total - start) or (not rows and (total or previous)):
             raise ValueError(f"Incomplete shelf page for {slug} at {start}")
         for row in rows:
             book = parse_row(row, status)
@@ -85,12 +93,13 @@ def collect_shelf(slug, previous, load=fetch):
         parts = urlsplit(url)
         if (parts.scheme, parts.netloc, parts.path) != ("https", "book.douban.com", f"/people/flynncao/{slug}") or parse_qs(parts.query).get("start") != [str(start)]:
             raise ValueError("Unrecognized Douban pagination link")
-    # Douban can count a hidden book. Accept a single gap only if all previous
-    # public records on this shelf are accounted for.
-    known_gap = total == len(books) + 1 and previous and previous.issubset(books)
-    if len(books) != total and not known_gap:
-        raise ValueError(f"Incomplete public shelf {slug}: {len(books)} of {total}")
-    return books
+    if len(books) != total:
+        missing = previous.keys() - books.keys()
+        if not previous or total != len(books) + 1 or len(missing) > 1:
+            raise ValueError(f"Incomplete public shelf {slug}: {len(books)} of {total}")
+        if missing:
+            return books, previous[missing.pop()]
+    return books, None
 
 
 def source(book, name):
@@ -131,14 +140,42 @@ def merge_book(douban, goodreads):
     return book
 
 
+def previous_douban_shelves(current, goodreads):
+    shelves = {status: {} for status, _ in SHELVES.values()}
+    reviews = {row["url"]: row.get("comment") for row in goodreads}
+    for book in current:
+        sources = {s["name"]: s for s in book["sources"]}
+        db = sources.get("豆瓣")
+        if not db:
+            continue
+        comment = book["comment"]
+        gr = sources.get("Goodreads")
+        # A sole Goodreads review lives on the merged book. Only carry forward
+        # a Douban note here (the Goodreads review is merged from the snapshot).
+        if gr and not gr.get("comment") and comment == reviews.get(gr["url"]):
+            comment = None
+        shelves[db["status"]][db["url"]] = {
+            **db, "title": book["title"], "author": book["author"],
+            "cover": book["cover"], "comment": comment,
+        }
+    return shelves
+
+
 def collect(current, goodreads, load=fetch):
     douban = {}
+    hidden_candidates = []
+    previous = previous_douban_shelves(current, goodreads)
     for slug, (status, _) in SHELVES.items():
-        previous = {s["url"] for b in current for s in b["sources"] if s["name"] == "豆瓣" and s["status"] == status}
-        shelf = collect_shelf(slug, previous, load)
+        shelf, candidate = collect_shelf(slug, previous[status], load)
         if douban.keys() & shelf.keys():
             raise ValueError("A book moved between shelves during collection")
         douban.update(shelf)
+        if candidate:
+            hidden_candidates.append(candidate)
+    # A known URL missing on one shelf may now be public on another. Restore
+    # its last record only if none of the three complete walks found it.
+    for candidate in hidden_candidates:
+        douban.setdefault(candidate["url"], candidate)
     merged = []
     seen_urls, seen_matches = set(), set()
     for gr in goodreads:
