@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T02:26:20+00:00",
+  "updated": "2026-12-13T05:59:14+00:00",
   "books": [
     {
       "title": "Siddhartha",
@@ -386,9 +386,9 @@
       "title": "德米安",
       "titleAlt": "Demian",
       "author": "[德] 赫尔曼·黑塞",
-      "status": "read",
-      "rating": 3,
-      "date": "2026-12-06",
+      "status": "to-read",
+      "rating": null,
+      "date": "2026-12-13",
       "comment": null,
       "cover": "https://img3.doubanio.com/view/subject/s/public/s33646692.jpg",
       "sources": [
@@ -403,15 +403,15 @@
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/35060088/",
-          "status": "read",
-          "rating": 3,
-          "date": "2026-12-06",
+          "status": "to-read",
+          "rating": null,
+          "date": "2026-12-13",
           "tags": []
         }
       ],
       "statusConflict": {
         "goodreads": "reading",
-        "douban": "read"
+        "douban": "to-read"
       }
     },
     {
