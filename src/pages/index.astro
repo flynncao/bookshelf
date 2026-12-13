@@ -1,17 +1,12 @@
 ---
 import catalog from '../../data/catalog.json';
 import Book from '../components/Book.astro';
+import { dateStamp, shelfEntry } from '../lib/readings';
 
 const labels = { all: '全部', reading: '在读', read: '读过', 'to-read': '想读' };
-const counts = { all: catalog.books.length, reading: 0, read: 0, 'to-read': 0 };
-for (const book of catalog.books) counts[book.status as keyof typeof counts]++;
-function shelfDate(value: string | null) {
-  const first = value?.split(';')[0].trim();
-  if (!first) return 0;
-  const midnight = /^\d{4}-\d{2}-\d{2}$/.test(first) ? first + 'T00:00:00Z' : first + ' 00:00:00 GMT';
-  return Date.parse(midnight) || 0;
-}
-const books = [...catalog.books].sort((a, b) => shelfDate(b.date) - shelfDate(a.date));
+const books = catalog.books.map(shelfEntry).sort((a, b) => (dateStamp(b.date) || 0) - (dateStamp(a.date) || 0));
+const counts = { all: books.length, reading: 0, read: 0, 'to-read': 0 };
+for (const book of books) counts[book.status as keyof typeof counts]++;
 const blog = 'https://flynncao.uk';
 ---
 <!doctype html>
@@ -41,7 +36,7 @@ const blog = 'https://flynncao.uk';
         <nav aria-label="站点导航"><ul>
           <li><a href={blog + '/'}>文章</a></li>
           <li><a href={blog + '/tags/'}>标签</a></li>
-          <li><a href="./" class="active" aria-current="page">书架</a></li>
+          <li><a href="./index.html" class="active" aria-current="page">书架</a></li>
           <li><a href={blog + '/about/'}>关于</a></li>
           <li><a href={blog + '/projects/'}>项目</a></li>
         </ul></nav>
@@ -55,31 +50,55 @@ const blog = 'https://flynncao.uk';
         <header class="page-head">
           <div class="decor" aria-hidden="true"></div>
           <h1>书架</h1>
-          <p><a href="https://www.douban.com/people/flynncao">豆瓣 · nalutalo</a> 与 <a href="https://www.goodreads.com/user/show/165341751-majimy">Goodreads · Majimy</a> 的阅读记录。</p>
           <p class="meta-line">共 {counts.all} 本 · 读过 {counts.read} · 在读 {counts.reading} · 想读 {counts['to-read']}</p>
         </header>
         <div class="toolbar js-only">
           <div class="filters" role="group" aria-label="按阅读状态筛选">
             {Object.entries(labels).map(([value, label]) => <button class="chip" type="button" data-filter={value} aria-controls="book-list" aria-pressed={value === 'all' ? 'true' : 'false'}>{label}</button>)}
           </div>
+          <p id="search-note" hidden><span></span> · <a href="./index.html">清除筛选</a></p>
         </div>
         <p class="sr-only" role="status" id="results"></p>
+        <p id="no-matches" hidden>没有找到匹配的书</p>
         <ul class="book-list" id="book-list">{books.map(book => <Book {book} {labels} />)}</ul>
       </main>
     </div>
     <script is:inline>
       const chips = document.querySelectorAll('[data-filter]');
-      const entries = document.querySelectorAll('#book-list > li');
+      const params = new URLSearchParams(location.search);
+      const normalize = value => (value ?? '').trim().toLowerCase();
+      const tag = normalize(params.get('tag')).replace(/^#/, '').trim();
+      const query = normalize(params.get('q')).replace(/^#/, '').trim();
+      const entries = Array.from(document.querySelectorAll('#book-list > li'), entry => {
+        const { tags, title, titleAlt, author } = entry.dataset;
+        const bookTags = JSON.parse(tags).map(value => normalize(value).replace(/^#/, ''));
+        const fields = [...bookTags, title, titleAlt, author];
+        const matches = (!tag || bookTags.includes(tag))
+          && (!query || fields.some(value => normalize(value).includes(query)));
+        return { entry, matches };
+      });
+      if (tag || query) {
+        const note = document.querySelector('#search-note');
+        note.querySelector('span').textContent = [
+          tag && '标签：' + tag, query && '搜索：' + query,
+        ].filter(Boolean).join(' · ');
+        note.hidden = false;
+      }
+
+      function filterByStatus(chip) {
+        const status = chip.dataset.filter;
+        for (const other of chips) other.setAttribute('aria-pressed', String(other === chip));
+        let visible = 0;
+        for (const { entry, matches } of entries) {
+          entry.hidden = !matches || (status !== 'all' && entry.dataset.status !== status);
+          if (!entry.hidden) visible++;
+        }
+        document.querySelector('#no-matches').hidden = visible > 0;
+        document.querySelector('#results').textContent = chip.textContent + '，共 ' + visible + ' 本';
+      }
+      filterByStatus(document.querySelector('[data-filter="all"]'));
       for (const chip of chips) {
-        chip.addEventListener('click', () => {
-          for (const other of chips) other.setAttribute('aria-pressed', String(other === chip));
-          let visible = 0;
-          for (const entry of entries) {
-            entry.hidden = chip.dataset.filter !== 'all' && entry.dataset.status !== chip.dataset.filter;
-            if (!entry.hidden) visible++;
-          }
-          document.querySelector('#results').textContent = chip.textContent + '，共 ' + visible + ' 本';
-        });
+        chip.addEventListener('click', () => filterByStatus(chip));
       }
     </script>
   </body>

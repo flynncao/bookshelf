@@ -195,9 +195,73 @@ nav a.active {
   font-size: 0.92em;
   margin-left: 0.35rem;
 }
+.byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25rem .8rem;
+  margin-top: .15rem;
+}
 .book-author {
   font-size: 0.85rem;
-  margin-top: 0.15rem;
+}
+.average {
+  border-left: 1px solid var(--line);
+  padding-left: .8rem;
+  color: var(--primary);
+  font-size: .78rem;
+}
+.average strong { font-variant-numeric: tabular-nums; }
+.readings {
+  list-style: none;
+  margin-top: .65rem;
+}
+.readings.paired {
+  border-inline-start: 1px solid var(--line);
+  margin-inline-start: .2rem;
+  padding-inline-start: 1rem;
+}
+.paired .reading { position: relative; }
+.paired .reading + .reading { margin-top: 1rem; }
+.paired .reading::before {
+  content: "";
+  position: absolute;
+  left: calc(-1rem - 3.5px);
+  top: .55rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--secondary);
+}
+.reading-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .18rem .65rem;
+}
+.reading-source {
+  font-size: .83rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: underline;
+  text-decoration-color: var(--line);
+  text-underline-offset: .23em;
+}
+.reading-source:hover { text-decoration-color: currentColor; }
+.score, .reading-date { font-size: .77rem; font-variant-numeric: tabular-nums; }
+.score { color: var(--primary); white-space: nowrap; }
+.reading-date time { white-space: nowrap; }
+.book-tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2rem .65rem;
+  margin-top: .55rem;
+  font-size: .78rem;
+}
+.book-tags li span { margin-inline-end: .12em; }
+@media (max-width: 479px) {
+  .reading-date { flex-basis: 100%; }
 }
 .badges {
   display: flex;
@@ -288,8 +352,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
   .chrome .footer { margin-top: 1.75rem; }
   main { grid-area: 1 / 1; }
 }
-.page-head a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .2em; }
-.page-head a:hover { text-decoration-color: var(--primary); }
+#search-note { font-size: .85rem; overflow-wrap: anywhere; }
+#search-note a { text-decoration: underline; text-underline-offset: .2em; }
 .book > div { min-width: 0; overflow-wrap: anywhere; }
 .book-title { font-size: 1.05rem; line-height: 1.48; }
 .cover-frame { position: relative; align-self: start; aspect-ratio: 2/3; }
@@ -302,10 +366,11 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .sources a { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .2em; }
 .sources .delimiter { opacity: .5; }
 .note { white-space: pre-line; }
-.review summary { list-style-position: inside; cursor: pointer; font-size: .78rem; margin-top: .5rem; }
+.review summary { list-style: none; cursor: pointer; font-size: .88rem; line-height: 1.7; margin-top: .55rem; }
+.review summary::-webkit-details-marker { display: none; }
 .review[open] .review-excerpt, .review[open] .more, .review:not([open]) .less { display: none; }
 .review-excerpt { font: inherit; white-space: normal; }
-.review summary .more, .review summary .less { text-decoration: underline; text-underline-offset: .2em; }
+.review summary .more, .review summary .less { font-size: .76rem; text-decoration: underline; text-underline-offset: .2em; white-space: nowrap; }
 .js-only { display: none; }
 .js .toolbar { display: flex; }
 .sr-only {
