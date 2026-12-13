@@ -34,12 +34,14 @@ def parse_row(row, status):
     rating = row.select_one('[class^="rating"][class$="-t"]')
     stars = re.fullmatch(r"rating([1-5])-t", rating["class"][0]) if rating else None
     date = re.search(r"\d{4}-\d{2}-\d{2}", text_of(row, ".date"))
+    comment = text_of(row, "p.comment.comment-item") or text_of(row, ".comment")
     return {
         "url": link["href"], "title": link["title"].strip(),
         "author": text_of(row, ".pub").split(" / ")[0],
         "date": date[0] if date else None, "status": status,
         "rating": int(stars[1]) if stars else None, "cover": cover,
-        "comment": text_of(row, ".comment") or None,
+        "comment": comment or None,
+        "tags": [tag for anchor in row.select(".tags a") if (tag := anchor.get_text(strip=True))],
     }
 
 
@@ -92,7 +94,14 @@ def collect_shelf(slug, previous, load=fetch):
 
 
 def source(book, name):
-    return {"name": name, **{key: book[key] for key in ("url", "status", "rating", "date")}}
+    result = {
+        "name": name,
+        **{key: book[key] for key in ("url", "status", "rating", "date")},
+        "tags": book.get("tags", []),
+    }
+    if "dateKind" in book:
+        result["dateKind"] = book["dateKind"]
+    return result
 
 
 def merge_book(douban, goodreads):
@@ -101,7 +110,10 @@ def merge_book(douban, goodreads):
     db = douban or {}
     sources = []
     if goodreads:
-        sources.append(source(gr, "Goodreads"))
+        gr_source = source(gr, "Goodreads")
+        if db.get("comment") and gr.get("comment"):
+            gr_source["comment"] = gr["comment"]
+        sources.append(gr_source)
     if douban:
         sources.append(source(db, "豆瓣"))
     book = {
@@ -111,7 +123,7 @@ def merge_book(douban, goodreads):
         "status": primary["status"],
         "rating": gr.get("rating") or db.get("rating"),
         "date": db.get("date") or gr.get("date"),
-        "comment": gr.get("comment") or db.get("comment"),
+        "comment": db.get("comment") or gr.get("comment"),
         "cover": db.get("cover"), "sources": sources,
     }
     if douban and goodreads and db["status"] != gr["status"]:
@@ -149,12 +161,20 @@ def collect(current, goodreads, load=fetch):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Fetch, validate and report counts without writing.")
+    parser.add_argument("--pages-dir", type=Path, help="Read saved Douban shelf pages locally (e.g. collect-0.html).")
     args = parser.parse_args()
     path = DATA / "catalog.json"
     original = path.read_bytes()
     current = json.loads(original)["books"]
     goodreads = json.loads((DATA / "goodreads.json").read_text())
-    books = collect(current, goodreads)
+
+    def load_saved_page(url):
+        parts = urlsplit(url)
+        slug = parts.path.rsplit("/", 1)[-1]
+        offset = parse_qs(parts.query).get("start", ["0"])[0]
+        return (args.pages_dir / f"{slug}-{offset}.html").read_bytes()
+
+    books = collect(current, goodreads, load_saved_page if args.pages_dir else fetch)
     for status in ("read", "reading", "to-read"):
         print(status, sum(book["status"] == status for book in books))
     print("total", len(books), "overlaps", sum(len(b["sources"]) == 2 for b in books),

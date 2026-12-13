@@ -19,7 +19,8 @@ const blog = 'https://flynncao.uk';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff" />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1d2027" />
     <title>书架 · Majimay与ザ・ワールド</title>
     <meta name="description" content="Majimay 的书架，收录来自豆瓣与 Goodreads 的读过、在读和想读书目。" />
     <link rel="canonical" href="https://books.flynncao.uk/" />
@@ -27,12 +28,7 @@ const blog = 'https://flynncao.uk';
     <link rel="stylesheet" href="./fonts.css" />
     <link rel="stylesheet" href="./bookshelf.css" />
     <script is:inline>
-      const root = document.documentElement;
-      root.classList.add('js');
-      let initialTheme;
-      try { initialTheme = localStorage.getItem('bookshelf-theme'); } catch {}
-      root.dataset.theme = initialTheme === 'light' || initialTheme === 'dark'
-        ? initialTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.classList.add('js');
     </script>
   </head>
   <body>
@@ -66,26 +62,12 @@ const blog = 'https://flynncao.uk';
           <div class="filters" role="group" aria-label="按阅读状态筛选">
             {Object.entries(labels).map(([value, label]) => <button class="chip" type="button" data-filter={value} aria-controls="book-list" aria-pressed={value === 'all' ? 'true' : 'false'}>{label}</button>)}
           </div>
-          <button type="button" class="theme-btn" id="theme" aria-label="深色模式">浅色 / 深色</button>
         </div>
         <p class="sr-only" role="status" id="results"></p>
         <ul class="book-list" id="book-list">{books.map(book => <Book {book} {labels} />)}</ul>
       </main>
     </div>
     <script is:inline>
-      const themeButton = document.querySelector('#theme');
-      function syncTheme() {
-        const dark = document.documentElement.dataset.theme === 'dark';
-        themeButton.setAttribute('aria-pressed', String(dark));
-        document.querySelector('meta[name="theme-color"]').content = dark ? '#1d2027' : '#ffffff';
-      }
-      syncTheme();
-      themeButton.addEventListener('click', () => {
-        const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-        document.documentElement.dataset.theme = theme;
-        try { localStorage.setItem('bookshelf-theme', theme); } catch {}
-        syncTheme();
-      });
       const chips = document.querySelectorAll('[data-filter]');
       const entries = document.querySelectorAll('#book-list > li');
       for (const chip of chips) {

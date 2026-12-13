@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T01:28:58+08:00",
+  "updated": "2026-12-13T02:26:20+00:00",
   "books": [
     {
       "title": "Siddhartha",
@@ -8,7 +8,7 @@
       "status": "read",
       "rating": 5,
       "date": "2026-01-18",
-      "comment": "To live is to experience. Siddhartha had lived his life, moving through pleasure and suffering, loss and healing. The world wounded him, yet through those wounds he learned what no teaching can give: wisdom cannot be spoken, only lived. And still there is a path—a river, a grove—where one may meditate, fast, and listen. There is always a Govinda who once was us, a Kamala who opens the way to love and sorrow, a Kamaswami who binds us to wealth and desire, and a child and Brahmin father who call us back to responsibility.\nFor those who seek heaven or perfect teachings to escape suffering, Siddhartha offers no doctrine. He asks only that we listen. In every voice of the world—pain and joy, sin and grace, stone and river—there is the same wholeness. Nothing is separate, nothing is meaningless. To love the world as it is, without judgment or desire to change it, is wisdom itself.",
+      "comment": "To love the world as it is, without judgment or desire to change it, is wisdom itself.",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s4465995.jpg",
       "sources": [
         {
@@ -16,14 +16,17 @@
           "url": "https://www.goodreads.com/book/show/42639871-siddharta",
           "status": "read",
           "rating": 5,
-          "date": "Jan 19, 2026"
+          "date": "Jan 19, 2026",
+          "tags": [],
+          "comment": "To live is to experience. Siddhartha had lived his life, moving through pleasure and suffering, loss and healing. The world wounded him, yet through those wounds he learned what no teaching can give: wisdom cannot be spoken, only lived. And still there is a path—a river, a grove—where one may meditate, fast, and listen. There is always a Govinda who once was us, a Kamala who opens the way to love and sorrow, a Kamaswami who binds us to wealth and desire, and a child and Brahmin father who call us back to responsibility.\nFor those who seek heaven or perfect teachings to escape suffering, Siddhartha offers no doctrine. He asks only that we listen. In every voice of the world—pain and joy, sin and grace, stone and river—there is the same wholeness. Nothing is separate, nothing is meaningless. To love the world as it is, without judgment or desire to change it, is wisdom itself."
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/1732250/",
           "status": "read",
           "rating": 5,
-          "date": "2026-01-18"
+          "date": "2026-01-18",
+          "tags": []
         }
       ]
     },
@@ -34,7 +37,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-11-30",
-      "comment": "**spoiler alert** The logical world is run by sensual man, you can expect but the world, and the people in it will answer you nothing. Meursault’s crime is not murder, but authenticity, he found a devastating freedom in his finals. We are the judge and even prison of our own, policing our feelings for the comfort of belongings. Am I brave enough to live for the raw, sensual truth of our existence, or this “logical world”? One must have pause his condemnation, if only for a second to discover their own freedom, the world will tremble and fear.",
+      "comment": "逻辑世界由感性之人掌控，你或许会期待，但这个世界，以及其中的人们，不会给你任何答案。默尔索的罪过并非谋杀，而是追求真实，他在毕业典礼上找到了毁灭性的自由。我们既是自己的法官，也是自己的牢笼，为了物质的舒适而压抑自己的情感。我是否有勇气为我们存在的原始、感性的真相而活，还是为了这个所谓的“逻辑世界”而活？人必须暂停谴责，哪怕只是一瞬间，去发现自身的自由，世界将会颤抖，将会恐惧。",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s4468484.jpg",
       "sources": [
         {
@@ -42,14 +45,17 @@
           "url": "https://www.goodreads.com/book/show/15686.The_Outsider",
           "status": "read",
           "rating": 4,
-          "date": "Nov 29, 2025"
+          "date": "Nov 29, 2025",
+          "tags": [],
+          "comment": "**spoiler alert** The logical world is run by sensual man, you can expect but the world, and the people in it will answer you nothing. Meursault’s crime is not murder, but authenticity, he found a devastating freedom in his finals. We are the judge and even prison of our own, policing our feelings for the comfort of belongings. Am I brave enough to live for the raw, sensual truth of our existence, or this “logical world”? One must have pause his condemnation, if only for a second to discover their own freedom, the world will tremble and fear."
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/4908885/",
           "status": "read",
           "rating": 4,
-          "date": "2025-11-30"
+          "date": "2025-11-30",
+          "tags": []
         }
       ]
     },
@@ -68,7 +74,9 @@
           "url": "https://www.goodreads.com/book/show/210003416-python-programming",
           "status": "read",
           "rating": 4,
-          "date": "May 04, 2025"
+          "date": "May 04, 2025",
+          "tags": [],
+          "dateKind": "added"
         }
       ]
     },
@@ -79,7 +87,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-06-03",
-      "comment": null,
+      "comment": "“Get busy living or get busy dying.”\n与监狱里的众人（乃至 Red）不同，Andy 即使有短暂的消沉，但从未放弃 hope。他也怕，想过各种 possibilities 和 indeterminacies，但他从未停止相信 hope。没有公正、甚至遭遇过折磨与复仇，但另一方面，spiritual pursuits（比如阅读）和 hobbies（比如地理）也成为了他后来最终能成功break free 的支柱。\n确实，在监狱的那些年，他某种程度上像是“死去”了一般。但因为他勇敢地维持自己的技能（和尊严），他并没有真的 “die”。就像墙上的女郎一样，那份藏在心底的 hope，一直支撑他熬过每一个难熬的深夜和Solidarity，他从未停止要活下去。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s3243540.jpg",
       "sources": [
         {
@@ -87,14 +95,16 @@
           "url": "https://www.goodreads.com/book/show/39664.Rita_Hayworth_and_Shawshank_Redemption",
           "status": "read",
           "rating": 4,
-          "date": "Sep 16, 2025"
+          "date": "Sep 16, 2025",
+          "tags": []
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/1461748/",
           "status": "read",
           "rating": 4,
-          "date": "2025-06-03"
+          "date": "2025-06-03",
+          "tags": []
         }
       ]
     },
@@ -105,7 +115,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-04-02",
-      "comment": "The sections discussing the pros and cons of dropping social media and other \"productivity\" tools are particularly useful. The breakdown of the FoMO effect teaches not only how to capture people's attention but also delivers a powerful reminder to those of us who rely on tweet reactions and reposts to simulate meaningful interactions. The strategies for distinguishing between work and life through a fixed schedule, as well as further reducing shallow work, may prove to be more effective and practical than those in Atomic Habits. Many of the ideas presented in this book resonate with those of David Allen, particularly the emphasis on minimizing the mental burden of the present moment to create an environment conducive to uninterrupted flow.",
+      "comment": "瑕不掩瑜。其中关于drop social media及其他“效率”工具pros/cons选择论很受用，拆解FIFO（Fear of Missing Out）不仅可以教会如何博人眼球，也给我们试图依赖social media的reaction/repost来模拟深度交流的人一记重拳（对于朋友圈持观望态度）；从fixed schedule来区分工作和生活、以及进一步压缩shallow work的策略成效和可用性或许要比Atomic Habit更加显著（后者我只记得了2-minute rule）；这部书里很多观点和David Allen有共通之处，那就是最大程度减少“当下”的心智负担，从而给无打扰的心流提供土壤。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s29497013.jpg",
       "sources": [
         {
@@ -113,14 +123,18 @@
           "url": "https://www.goodreads.com/book/show/25744928-deep-work",
           "status": "read",
           "rating": 4,
-          "date": "Jan 21, 2025"
+          "date": "Jan 21, 2025",
+          "tags": [],
+          "dateKind": "added",
+          "comment": "The sections discussing the pros and cons of dropping social media and other \"productivity\" tools are particularly useful. The breakdown of the FoMO effect teaches not only how to capture people's attention but also delivers a powerful reminder to those of us who rely on tweet reactions and reposts to simulate meaningful interactions. The strategies for distinguishing between work and life through a fixed schedule, as well as further reducing shallow work, may prove to be more effective and practical than those in Atomic Habits. Many of the ideas presented in this book resonate with those of David Allen, particularly the emphasis on minimizing the mental burden of the present moment to create an environment conducive to uninterrupted flow."
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/26649613/",
           "status": "read",
           "rating": 4,
-          "date": "2025-04-02"
+          "date": "2025-04-02",
+          "tags": []
         }
       ]
     },
@@ -131,7 +145,7 @@
       "status": "read",
       "rating": 2,
       "date": "2025-01-19",
-      "comment": "The biggest problem with this book, whether it's offering comforting advice or being blunt, is that each chapter presents a theoretical outcome, but these are constantly tied to the chapter titles with disorganized, story-like theories that are impossible to execute, despite being labeled as a “self-help” book. The first half is full of casual use of the f-word, and the second half is flooded with “entitlement” here and there. I'm done of his cheap attempts to court popularit. In the final chapter, he reached enlightenment on the cliffs of Cape of Good Hope, grasping the true meaning of life and death. It’s like the Buddha achieving enlightenment under a fig tree —genius!",
+      "comment": "鸡汤也好、粗鲁也好本书最大的问题在于每一个chapter讲一个理论结果一直都在进行和标题有关系但毫无章法的套故事理论，且这些理论都无法执行as a “self-help”book. 前半部肆意f-word后半部大批entitlement。适合美国宝宝体质的三省吾身，噱头够了，你赢了。（atomic habits 3⭐️所以这个2⭐️ 有些有用的观点可以参考 但太啰嗦）",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s29444353.jpg",
       "sources": [
         {
@@ -139,14 +153,17 @@
           "url": "https://www.goodreads.com/book/show/28257707-the-subtle-art-of-not-giving-a-f-ck",
           "status": "read",
           "rating": 2,
-          "date": "Jan 19, 2025"
+          "date": "Jan 19, 2025",
+          "tags": [],
+          "comment": "The biggest problem with this book, whether it's offering comforting advice or being blunt, is that each chapter presents a theoretical outcome, but these are constantly tied to the chapter titles with disorganized, story-like theories that are impossible to execute, despite being labeled as a “self-help” book. The first half is full of casual use of the f-word, and the second half is flooded with “entitlement” here and there. I'm done of his cheap attempts to court popularit. In the final chapter, he reached enlightenment on the cliffs of Cape of Good Hope, grasping the true meaning of life and death. It’s like the Buddha achieving enlightenment under a fig tree —genius!"
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/26895197/",
           "status": "read",
           "rating": 2,
-          "date": "2025-01-19"
+          "date": "2025-01-19",
+          "tags": []
         }
       ]
     },
@@ -165,7 +182,8 @@
           "url": "https://www.goodreads.com/book/show/55742256-cognitive-behavioral-therapy-for-depression",
           "status": "read",
           "rating": 4,
-          "date": "Dec 31, 2024; Dec 27, 2024"
+          "date": "Dec 31, 2024; Dec 27, 2024",
+          "tags": []
         }
       ]
     },
@@ -184,7 +202,8 @@
           "url": "https://www.goodreads.com/book/show/43306206-the-courage-to-be-disliked",
           "status": "read",
           "rating": 3,
-          "date": "Apr 02, 2024"
+          "date": "Apr 02, 2024",
+          "tags": []
         }
       ]
     },
@@ -195,7 +214,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-02-06",
-      "comment": "A book that makes you realize how extravagant Americans can be. The theories are solid, but most concepts feel a bit outdated and irrelevant for East Asians in 2024, especially the part about piggy banks. Moreover, the idea of \"live rich now\" just follows the well-trodden path of saving → starting a business → achieving financial freedom.",
+      "comment": "一本书让你认识到老美有多铺张浪费。理论很solid但大多数概念对2024年的东亚人而言有点陈旧无用，尤其储钱罐部分，而live rich now只是遵循了老生常谈积累->创业->financial freedom的路子。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s33534967.jpg",
       "sources": [
         {
@@ -203,14 +222,17 @@
           "url": "https://www.goodreads.com/book/show/42672465-the-latte-factor",
           "status": "read",
           "rating": 3,
-          "date": "Feb 06, 2025"
+          "date": "Feb 06, 2025",
+          "tags": [],
+          "comment": "A book that makes you realize how extravagant Americans can be. The theories are solid, but most concepts feel a bit outdated and irrelevant for East Asians in 2024, especially the part about piggy banks. Moreover, the idea of \"live rich now\" just follows the well-trodden path of saving → starting a business → achieving financial freedom."
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/34912415/",
           "status": "read",
           "rating": 3,
-          "date": "2025-02-06"
+          "date": "2025-02-06",
+          "tags": []
         }
       ]
     },
@@ -221,7 +243,7 @@
       "status": "read",
       "rating": 5,
       "date": "2024-12-05",
-      "comment": "The human brain is the best planning machine, but you need to trust and rely on an external system to assist the psychic RAM in single-threaded processing, otherwise even a bag of unthrown garbage will haunt your subconscious mind.",
+      "comment": "人脑就是最好的计划机器，但你需要信任和依赖一个外部系统来协助psychic RAM进行单线程处理，否则即使一袋未丢的垃圾都会让你的潜意识魂牵梦绕。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s27257299.jpg",
       "sources": [
         {
@@ -229,14 +251,17 @@
           "url": "https://www.goodreads.com/book/show/1633.Getting_Things_Done",
           "status": "read",
           "rating": 5,
-          "date": "Dec 06, 2024"
+          "date": "Dec 06, 2024",
+          "tags": [],
+          "comment": "The human brain is the best planning machine, but you need to trust and rely on an external system to assist the psychic RAM in single-threaded processing, otherwise even a bag of unthrown garbage will haunt your subconscious mind."
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/1316569/",
           "status": "read",
           "rating": 5,
-          "date": "2024-12-05"
+          "date": "2024-12-05",
+          "tags": []
         }
       ]
     },
@@ -255,7 +280,8 @@
           "url": "https://www.goodreads.com/book/show/40121378-atomic-habits",
           "status": "read",
           "rating": 3,
-          "date": "Feb 12, 2024"
+          "date": "Feb 12, 2024",
+          "tags": []
         }
       ]
     },
@@ -274,7 +300,8 @@
           "url": "https://www.goodreads.com/book/show/50714359-the-unfair-advantage",
           "status": "read",
           "rating": 4,
-          "date": "Sep 07, 2023"
+          "date": "Sep 07, 2023",
+          "tags": []
         }
       ]
     },
@@ -293,14 +320,17 @@
           "url": "https://www.goodreads.com/book/show/77203.The_Kite_Runner",
           "status": "read",
           "rating": 3,
-          "date": "May 01, 2023"
+          "date": "May 01, 2023",
+          "tags": [],
+          "dateKind": "added"
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/1770782/",
           "status": "read",
           "rating": 5,
-          "date": "2018-12-30"
+          "date": "2018-12-30",
+          "tags": []
         }
       ]
     },
@@ -319,14 +349,16 @@
           "url": "https://www.goodreads.com/book/show/18297494-one-man-s-view-of-the-world",
           "status": "read",
           "rating": 4,
-          "date": "Aug 07, 2023"
+          "date": "Aug 07, 2023",
+          "tags": []
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/26413154/",
           "status": "read",
           "rating": 4,
-          "date": "2025-01-09"
+          "date": "2025-01-09",
+          "tags": []
         }
       ]
     },
@@ -345,7 +377,8 @@
           "url": "https://www.goodreads.com/book/show/827597.Word_Power_Made_Easy",
           "status": "read",
           "rating": 4,
-          "date": "Jul 24, 2023"
+          "date": "Jul 24, 2023",
+          "tags": []
         }
       ]
     },
@@ -364,14 +397,16 @@
           "url": "https://www.goodreads.com/book/show/43609577-demian",
           "status": "reading",
           "rating": null,
-          "date": "May 17, 2026"
+          "date": "May 17, 2026",
+          "tags": []
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/35060088/",
           "status": "read",
           "rating": 3,
-          "date": "2026-12-06"
+          "date": "2026-12-06",
+          "tags": []
         }
       ],
       "statusConflict": {
@@ -394,7 +429,8 @@
           "url": "https://www.goodreads.com/book/show/6708.The_Power_of_Now",
           "status": "reading",
           "rating": null,
-          "date": "Sep 16, 2025"
+          "date": "Sep 16, 2025",
+          "tags": []
         }
       ]
     },
@@ -413,7 +449,8 @@
           "url": "https://www.goodreads.com/book/show/16631.Steppenwolf",
           "status": "to-read",
           "rating": null,
-          "date": "May 09, 2026"
+          "date": "May 09, 2026",
+          "tags": []
         }
       ]
     },
@@ -432,7 +469,8 @@
           "url": "https://www.goodreads.com/book/show/1032.Trump",
           "status": "to-read",
           "rating": null,
-          "date": "Mar 23, 2026"
+          "date": "Mar 23, 2026",
+          "tags": []
         }
       ]
     },
@@ -451,7 +489,8 @@
           "url": "https://www.goodreads.com/book/show/98897.Why_We_Want_You_To_Be_Rich",
           "status": "to-read",
           "rating": null,
-          "date": "Mar 23, 2026"
+          "date": "Mar 23, 2026",
+          "tags": []
         }
       ]
     },
@@ -470,7 +509,8 @@
           "url": "https://www.goodreads.com/book/show/209234015-build-a-large-language-model",
           "status": "to-read",
           "rating": null,
-          "date": "Feb 08, 2026"
+          "date": "Feb 08, 2026",
+          "tags": []
         }
       ]
     },
@@ -489,7 +529,8 @@
           "url": "https://www.goodreads.com/book/show/9320.Allen_Carr_s_Easy_Way_for_Women_to_Stop_Smoking",
           "status": "to-read",
           "rating": null,
-          "date": "Jan 23, 2026"
+          "date": "Jan 23, 2026",
+          "tags": []
         }
       ]
     },
@@ -500,7 +541,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-07-09",
-      "comment": null,
+      "comment": "鼠疫不是生活，生活本身才是生活。",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s27003191.jpg",
       "sources": [
         {
@@ -508,14 +549,16 @@
           "url": "https://www.goodreads.com/book/show/11989.The_Plague",
           "status": "to-read",
           "rating": null,
-          "date": "Jan 23, 2026"
+          "date": "Jan 23, 2026",
+          "tags": []
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/24257229/",
           "status": "read",
           "rating": 4,
-          "date": "2026-07-09"
+          "date": "2026-07-09",
+          "tags": []
         }
       ],
       "statusConflict": {
@@ -538,14 +581,16 @@
           "url": "https://www.goodreads.com/book/show/25905.Beneath_the_Wheel",
           "status": "to-read",
           "rating": null,
-          "date": "Jan 23, 2026"
+          "date": "Jan 23, 2026",
+          "tags": []
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/36145653/",
           "status": "reading",
           "rating": null,
-          "date": "2026-02-08"
+          "date": "2026-02-08",
+          "tags": []
         }
       ],
       "statusConflict": {
@@ -568,7 +613,8 @@
           "url": "https://www.goodreads.com/book/show/3836.Don_Quixote",
           "status": "to-read",
           "rating": null,
-          "date": "Dec 26, 2025"
+          "date": "Dec 26, 2025",
+          "tags": []
         }
       ]
     },
@@ -587,7 +633,8 @@
           "url": "https://www.goodreads.com/book/show/15014.Crucial_Conversations",
           "status": "to-read",
           "rating": null,
-          "date": "Sep 22, 2025"
+          "date": "Sep 22, 2025",
+          "tags": []
         }
       ]
     },
@@ -606,7 +653,8 @@
           "url": "https://www.goodreads.com/book/show/54505323-invent-and-wander",
           "status": "to-read",
           "rating": null,
-          "date": "Jul 27, 2025"
+          "date": "Jul 27, 2025",
+          "tags": []
         }
       ]
     },
@@ -625,7 +673,8 @@
           "url": "https://www.goodreads.com/book/show/8048177-the-language-of-emotions",
           "status": "to-read",
           "rating": null,
-          "date": "Jul 09, 2025"
+          "date": "Jul 09, 2025",
+          "tags": []
         }
       ]
     },
@@ -644,7 +693,8 @@
           "url": "https://www.goodreads.com/book/show/108986.Introduction_to_Algorithms",
           "status": "to-read",
           "rating": null,
-          "date": "May 27, 2025"
+          "date": "May 27, 2025",
+          "tags": []
         }
       ]
     },
@@ -663,7 +713,8 @@
           "url": "https://www.goodreads.com/book/show/3228917-outliers",
           "status": "to-read",
           "rating": null,
-          "date": "May 07, 2025"
+          "date": "May 07, 2025",
+          "tags": []
         }
       ]
     },
@@ -682,7 +733,8 @@
           "url": "https://www.goodreads.com/book/show/48581741-the-role-of-deliberate-practice-in-the-acquisition-of-expert-performance",
           "status": "to-read",
           "rating": null,
-          "date": "Apr 30, 2025"
+          "date": "Apr 30, 2025",
+          "tags": []
         }
       ]
     },
@@ -701,7 +753,8 @@
           "url": "https://www.goodreads.com/book/show/26312997-peak",
           "status": "to-read",
           "rating": null,
-          "date": "Apr 30, 2025"
+          "date": "Apr 30, 2025",
+          "tags": []
         }
       ]
     },
@@ -720,7 +773,8 @@
           "url": "https://www.goodreads.com/book/show/253203.How_to_Become_a_Straight_A_Student",
           "status": "to-read",
           "rating": null,
-          "date": "Feb 08, 2025"
+          "date": "Feb 08, 2025",
+          "tags": []
         }
       ]
     },
@@ -739,7 +793,8 @@
           "url": "https://www.goodreads.com/book/show/2054761.The_Snowball",
           "status": "to-read",
           "rating": null,
-          "date": "Jan 19, 2025"
+          "date": "Jan 19, 2025",
+          "tags": []
         }
       ]
     },
@@ -758,7 +813,8 @@
           "url": "https://www.goodreads.com/book/show/44882.Code",
           "status": "to-read",
           "rating": null,
-          "date": "Dec 02, 2024"
+          "date": "Dec 02, 2024",
+          "tags": []
         }
       ]
     },
@@ -777,7 +833,8 @@
           "url": "https://www.goodreads.com/book/show/54072907-the-empathy-diaries",
           "status": "to-read",
           "rating": null,
-          "date": "Nov 28, 2024"
+          "date": "Nov 28, 2024",
+          "tags": []
         }
       ]
     },
@@ -796,7 +853,8 @@
           "url": "https://www.goodreads.com/book/show/34921573-lost-connections",
           "status": "to-read",
           "rating": null,
-          "date": "Oct 10, 2024"
+          "date": "Oct 10, 2024",
+          "tags": []
         }
       ]
     },
@@ -815,7 +873,8 @@
           "url": "https://www.goodreads.com/book/show/61604770-together",
           "status": "to-read",
           "rating": null,
-          "date": "Oct 10, 2024"
+          "date": "Oct 10, 2024",
+          "tags": []
         }
       ]
     },
@@ -834,7 +893,8 @@
           "url": "https://www.goodreads.com/book/show/204927599-nexus",
           "status": "to-read",
           "rating": null,
-          "date": "Sep 19, 2024"
+          "date": "Sep 19, 2024",
+          "tags": []
         }
       ]
     },
@@ -853,14 +913,16 @@
           "url": "https://www.goodreads.com/book/show/567610.How_to_Read_a_Book",
           "status": "to-read",
           "rating": 4,
-          "date": "Aug 15, 2024"
+          "date": "Aug 15, 2024",
+          "tags": []
         },
         {
           "name": "豆瓣",
           "url": "https://book.douban.com/subject/1383525/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-02-15"
+          "date": "2025-02-15",
+          "tags": []
         }
       ]
     },
@@ -879,7 +941,10 @@
           "url": "https://www.goodreads.com/book/show/148050.JavaScript",
           "status": "to-read",
           "rating": 4,
-          "date": "Feb 24, 2024"
+          "date": "Feb 24, 2024",
+          "tags": [
+            "javascript"
+          ]
         }
       ]
     },
@@ -898,7 +963,8 @@
           "url": "https://www.goodreads.com/book/show/48570456-effective-typescript",
           "status": "to-read",
           "rating": null,
-          "date": "Oct 24, 2023"
+          "date": "Oct 24, 2023",
+          "tags": []
         }
       ]
     },
@@ -917,7 +983,8 @@
           "url": "https://www.goodreads.com/book/show/44667183-the-madness-of-crowds",
           "status": "to-read",
           "rating": null,
-          "date": "Sep 29, 2023"
+          "date": "Sep 29, 2023",
+          "tags": []
         }
       ]
     },
@@ -936,7 +1003,8 @@
           "url": "https://www.goodreads.com/book/show/10182483-all-about-words",
           "status": "to-read",
           "rating": null,
-          "date": "Aug 28, 2023"
+          "date": "Aug 28, 2023",
+          "tags": []
         }
       ]
     },
@@ -955,7 +1023,8 @@
           "url": "https://www.goodreads.com/book/show/3735293-clean-code",
           "status": "to-read",
           "rating": null,
-          "date": "Jul 24, 2023"
+          "date": "Jul 24, 2023",
+          "tags": []
         }
       ]
     },
@@ -974,7 +1043,8 @@
           "url": "https://www.goodreads.com/book/show/54140556-working-in-public",
           "status": "to-read",
           "rating": null,
-          "date": "Jul 24, 2023"
+          "date": "Jul 24, 2023",
+          "tags": []
         }
       ]
     },
@@ -985,7 +1055,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-10-11",
-      "comment": null,
+      "comment": "叶菲莫夫和卡佳那段很喜欢很甜  第三段很压抑",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s34632192.jpg",
       "sources": [
         {
@@ -993,7 +1063,8 @@
           "url": "https://book.douban.com/subject/36504167/",
           "status": "read",
           "rating": 4,
-          "date": "2026-10-11"
+          "date": "2026-10-11",
+          "tags": []
         }
       ]
     },
@@ -1004,7 +1075,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-06-11",
-      "comment": null,
+      "comment": "虚无但无法忘却人性之美，理性但无法完全抛却人性，两条超人路线最后都走向不同结局的衰亡，对我而言、难道没有第三条路可走吗？",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s34711694.jpg",
       "sources": [
         {
@@ -1012,7 +1083,8 @@
           "url": "https://book.douban.com/subject/25887912/",
           "status": "read",
           "rating": 4,
-          "date": "2026-06-11"
+          "date": "2026-06-11",
+          "tags": []
         }
       ]
     },
@@ -1023,7 +1095,7 @@
       "status": "read",
       "rating": 5,
       "date": "2026-04-23",
-      "comment": null,
+      "comment": "自由高于结果，甚至可以取代意义。流动的真实，未尝不是唾手可得…也未尝卑鄙。",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s33627136.jpg",
       "sources": [
         {
@@ -1031,7 +1103,8 @@
           "url": "https://book.douban.com/subject/34826113/",
           "status": "read",
           "rating": 5,
-          "date": "2026-04-23"
+          "date": "2026-04-23",
+          "tags": []
         }
       ]
     },
@@ -1042,7 +1115,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-04-18",
-      "comment": null,
+      "comment": "自由即责任，即回归真实的生活、直面真实的生活；直面他者的声音、甚至是噪音；直面自己内心的波澜，即便是无谓的抗争，拥抱、然后消化它",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s6235123.jpg",
       "sources": [
         {
@@ -1050,7 +1123,8 @@
           "url": "https://book.douban.com/subject/5330333/",
           "status": "read",
           "rating": 4,
-          "date": "2026-04-18"
+          "date": "2026-04-18",
+          "tags": []
         }
       ]
     },
@@ -1061,7 +1135,7 @@
       "status": "read",
       "rating": 3,
       "date": "2026-04-03",
-      "comment": null,
+      "comment": "人生也许就要抛却意识形态，尽情玩乐，从现实生活憧憬未来，活着就是青春。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s32327217.jpg",
       "sources": [
         {
@@ -1069,7 +1143,8 @@
           "url": "https://book.douban.com/subject/30158992/",
           "status": "read",
           "rating": 3,
-          "date": "2026-04-03"
+          "date": "2026-04-03",
+          "tags": []
         }
       ]
     },
@@ -1080,7 +1155,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-03-30",
-      "comment": null,
+      "comment": "他者的消失有时候是因为同者的声音太过廓燥嘈杂，从而掩盖了倾听和裂缝产生的机会；我们应给沉默、给倾听、给对立以机会。全无他者、工具化他者的社会充满了对凝视的恐惧，这是资本和政治家的甘饴，但却是个体福祉和自由的噩梦。",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s33300501.jpg",
       "sources": [
         {
@@ -1088,7 +1163,8 @@
           "url": "https://book.douban.com/subject/33442258/",
           "status": "read",
           "rating": 4,
-          "date": "2026-03-30"
+          "date": "2026-03-30",
+          "tags": []
         }
       ]
     },
@@ -1099,7 +1175,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-03-19",
-      "comment": null,
+      "comment": "并非积极的生活，而是沉思的生活才能使人类获得其应有的状态。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s33300502.jpg",
       "sources": [
         {
@@ -1107,7 +1183,8 @@
           "url": "https://book.douban.com/subject/33442259/",
           "status": "read",
           "rating": 4,
-          "date": "2026-03-19"
+          "date": "2026-03-19",
+          "tags": []
         }
       ]
     },
@@ -1118,7 +1195,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-03-12",
-      "comment": null,
+      "comment": "如果人真是被剖开的两面球，那么爱与欲注定无法分离。爱是对“美”和“善”的渴望，正因为还不拥有，才驱动我们向上攀登，接近更纯粹的精神之爱。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s25807032.jpg",
       "sources": [
         {
@@ -1126,7 +1203,8 @@
           "url": "https://book.douban.com/subject/21570668/",
           "status": "read",
           "rating": 4,
-          "date": "2026-03-12"
+          "date": "2026-03-12",
+          "tags": []
         }
       ]
     },
@@ -1145,7 +1223,8 @@
           "url": "https://book.douban.com/subject/3391246/",
           "status": "read",
           "rating": null,
-          "date": "2026-03-11"
+          "date": "2026-03-11",
+          "tags": []
         }
       ]
     },
@@ -1156,7 +1235,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-03-11",
-      "comment": null,
+      "comment": "无法在光明中拥有完美，便引诱完美一同堕落。海潮汹涌，蝉鸣聒噪，老去的青春像密林里丢失的玛瑙玉，如果回归日常，又怎配得上那场禁忌的热情？美禁不起回味，你我倏忽如春雪，消融无痕。",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s33790521.jpg",
       "sources": [
         {
@@ -1164,7 +1243,8 @@
           "url": "https://book.douban.com/subject/35290865/",
           "status": "read",
           "rating": 4,
-          "date": "2026-03-11"
+          "date": "2026-03-11",
+          "tags": []
         }
       ]
     },
@@ -1175,7 +1255,7 @@
       "status": "read",
       "rating": 3,
       "date": "2026-02-19",
-      "comment": null,
+      "comment": "以作家的敏锐与知识分子的良知，冷峻剖开时代的荒诞与伤痛。他像鲁迅般爱之深、责之切，又似王小波般在字里行间透出对精神松绑的深切渴望。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s27999290.jpg",
       "sources": [
         {
@@ -1183,7 +1263,8 @@
           "url": "https://book.douban.com/subject/26291216/",
           "status": "read",
           "rating": 3,
-          "date": "2026-02-19"
+          "date": "2026-02-19",
+          "tags": []
         }
       ]
     },
@@ -1194,7 +1275,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-02-06",
-      "comment": null,
+      "comment": "个人信念会因为人性复杂而消磨、褪色，这需要一个调和，当和解无法完成，人会渐渐走向堕落和毁灭。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s29432467.jpg",
       "sources": [
         {
@@ -1202,7 +1283,8 @@
           "url": "https://book.douban.com/subject/25720322/",
           "status": "read",
           "rating": 4,
-          "date": "2026-02-06"
+          "date": "2026-02-06",
+          "tags": []
         }
       ]
     },
@@ -1213,7 +1295,7 @@
       "status": "read",
       "rating": 4,
       "date": "2026-01-01",
-      "comment": null,
+      "comment": "加缪认为幸福和厄运都是突如其来的，因此不必感恩这些是命运之神的杰作，反而应当自己创造意义、自己创造价值和乐趣，从“命运之神”的“安排”中脱身。作为凡人的我们是不会像奥林匹斯神一样被降下地狱无尽受罚的，一块不大不小的人间的石头刚刚好。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s33778488.jpg",
       "sources": [
         {
@@ -1221,7 +1303,8 @@
           "url": "https://book.douban.com/subject/35271657/",
           "status": "read",
           "rating": 4,
-          "date": "2026-01-01"
+          "date": "2026-01-01",
+          "tags": []
         }
       ]
     },
@@ -1232,7 +1315,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-12-22",
-      "comment": null,
+      "comment": "菊治觉得肮脏的关系不配拥有，于是转而投向自己心目中的白月光；倒是起承转合都在茶室茶具了，雷雨声掩盖不住低语、挥之不去的志野碗和藤蔓一样死死缠住的羁绊，死人操纵活人，活人也会阴魂不散。罪不能消，不如一同成为共犯。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s28371548.jpg",
       "sources": [
         {
@@ -1240,7 +1323,8 @@
           "url": "https://book.douban.com/subject/24736900/",
           "status": "read",
           "rating": 3,
-          "date": "2025-12-22"
+          "date": "2025-12-22",
+          "tags": []
         }
       ]
     },
@@ -1251,7 +1335,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-11-14",
-      "comment": null,
+      "comment": "这次是绝美的纯爱故事。此去离去再也不见，一生不见如同死别。表面看少男少女的情愫的确是一层窗户纸，但谁都不捅破的默契代表了这后面更厚的窗——等级和角色。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s1056010.jpg",
       "sources": [
         {
@@ -1259,7 +1343,8 @@
           "url": "https://book.douban.com/subject/1005521/",
           "status": "read",
           "rating": 3,
-          "date": "2025-11-14"
+          "date": "2025-11-14",
+          "tags": []
         }
       ]
     },
@@ -1270,7 +1355,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-11-05",
-      "comment": null,
+      "comment": "如果说之前三岛的作品尽显了生命的无常和脆弱美，这部田园牧歌则凸显了顽强的生命力：船夫、海女、人与人的关系和感情，被浪花长久地侵袭磨炼但是屹立不倒的礁头。",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s33832854.jpg",
       "sources": [
         {
@@ -1278,7 +1363,8 @@
           "url": "https://book.douban.com/subject/35365849/",
           "status": "read",
           "rating": 3,
-          "date": "2025-11-05"
+          "date": "2025-11-05",
+          "tags": []
         }
       ]
     },
@@ -1289,7 +1375,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-10-23",
-      "comment": null,
+      "comment": "足够简单，足够明了，足够详细，重塑了我对摄影摄像的认识和兴趣，一本负责任的摄影入门指南，作为无数技巧和艺术、叙事的起点，它做到了。最喜欢的部分是本书大多数样张都是风光摄影。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s34093170.jpg",
       "sources": [
         {
@@ -1297,7 +1383,8 @@
           "url": "https://book.douban.com/subject/35701831/",
           "status": "read",
           "rating": 5,
-          "date": "2025-10-23"
+          "date": "2025-10-23",
+          "tags": []
         }
       ]
     },
@@ -1308,7 +1395,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-10-08",
-      "comment": null,
+      "comment": "由妒忌和偏执起，只有在残缺、病态、混乱的爱里才能找得容身之所和精神支柱的悦子终于，在健全和可期盼的爱即将到来之前，如同送走将死的丈夫清醒地找回了“不配”、“痛苦”、“迷惘”的自己，以美之名施以毁灭。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s33832852.jpg",
       "sources": [
         {
@@ -1316,7 +1403,8 @@
           "url": "https://book.douban.com/subject/35365847/",
           "status": "read",
           "rating": 5,
-          "date": "2025-10-08"
+          "date": "2025-10-08",
+          "tags": []
         }
       ]
     },
@@ -1327,7 +1415,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-09-20",
-      "comment": null,
+      "comment": "园子的真实存在和列车上狼吞虎咽女孩一样令人痛苦，因为是黑暗、鲜血和死亡的反面，时时刻刻提醒着我和真实美的永恒距离，肉欲的错位像撕开窗帘的手一般残暴地切开了美的幻象，窗外是混乱的世人；爱要么是投射，要么是义务，总之是无法进入的画中的世界。",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s33832851.jpg",
       "sources": [
         {
@@ -1335,7 +1423,8 @@
           "url": "https://book.douban.com/subject/35365846/",
           "status": "read",
           "rating": 4,
-          "date": "2025-09-20"
+          "date": "2025-09-20",
+          "tags": []
         }
       ]
     },
@@ -1346,7 +1435,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-09-13",
-      "comment": null,
+      "comment": "Wish I had read this book earlier. I respect the mindsets he has and there are few chapters that give me tremendous inspiring moments . However the investment part lies on his own experiences and the real estate industry he is working at. Still this is a clear, easy to read book and definitely worth reading.",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s29531938.jpg",
       "sources": [
         {
@@ -1354,7 +1443,8 @@
           "url": "https://book.douban.com/subject/1341506/",
           "status": "read",
           "rating": 4,
-          "date": "2025-09-13"
+          "date": "2025-09-13",
+          "tags": []
         }
       ]
     },
@@ -1365,7 +1455,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-08-31",
-      "comment": null,
+      "comment": "精彩绝伦的心理战\n平凡桥段积淀后总能给人会心一击\n表面上阿秀和津田的明\n压过了小林和阿延的暗\n但实际上都被交错灰所支配",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s33990591.jpg",
       "sources": [
         {
@@ -1373,7 +1463,8 @@
           "url": "https://book.douban.com/subject/35080695/",
           "status": "read",
           "rating": 5,
-          "date": "2025-08-31"
+          "date": "2025-08-31",
+          "tags": []
         }
       ]
     },
@@ -1384,7 +1475,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-08-20",
-      "comment": null,
+      "comment": "美",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s34802556.jpg",
       "sources": [
         {
@@ -1392,7 +1483,8 @@
           "url": "https://book.douban.com/subject/35051822/",
           "status": "read",
           "rating": 4,
-          "date": "2025-08-20"
+          "date": "2025-08-20",
+          "tags": []
         }
       ]
     },
@@ -1403,7 +1495,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-08-18",
-      "comment": null,
+      "comment": "史诗，希望有机会能重读",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s34777382.jpg",
       "sources": [
         {
@@ -1411,7 +1503,8 @@
           "url": "https://book.douban.com/subject/10564071/",
           "status": "read",
           "rating": 5,
-          "date": "2025-08-18"
+          "date": "2025-08-18",
+          "tags": []
         }
       ]
     },
@@ -1430,7 +1523,8 @@
           "url": "https://book.douban.com/subject/35295592/",
           "status": "read",
           "rating": 4,
-          "date": "2025-08-01"
+          "date": "2025-08-01",
+          "tags": []
         }
       ]
     },
@@ -1441,7 +1535,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-07-21",
-      "comment": null,
+      "comment": "一个不能容纳虫子的人类社会，就会用过异化的筛网来完成盛大的合理化。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s33760818.jpg",
       "sources": [
         {
@@ -1449,7 +1543,8 @@
           "url": "https://book.douban.com/subject/35096299/",
           "status": "read",
           "rating": 4,
-          "date": "2025-07-21"
+          "date": "2025-07-21",
+          "tags": []
         }
       ]
     },
@@ -1460,7 +1555,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-07-08",
-      "comment": null,
+      "comment": "我们有着成年人的外壳，但内在都是永远哭闹不知满足的婴儿。",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s27040931.jpg",
       "sources": [
         {
@@ -1468,7 +1563,8 @@
           "url": "https://book.douban.com/subject/2514307/",
           "status": "read",
           "rating": 4,
-          "date": "2025-07-08"
+          "date": "2025-07-08",
+          "tags": []
         }
       ]
     },
@@ -1479,7 +1575,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-07-01",
-      "comment": null,
+      "comment": "费尽心思证明自己的存在，丑陋且痛苦。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s34712439.jpg",
       "sources": [
         {
@@ -1487,7 +1583,8 @@
           "url": "https://book.douban.com/subject/36557107/",
           "status": "read",
           "rating": 4,
-          "date": "2025-07-01"
+          "date": "2025-07-01",
+          "tags": []
         }
       ]
     },
@@ -1498,7 +1595,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-06-29",
-      "comment": null,
+      "comment": "一贯的文笔犀利真诚，但看多了论述像师父念经，熟悉的不熟悉的领域都想战斗一番，当然该幽默的地方还是幽默的。",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s29609541.jpg",
       "sources": [
         {
@@ -1506,7 +1603,8 @@
           "url": "https://book.douban.com/subject/27156834/",
           "status": "read",
           "rating": 3,
-          "date": "2025-06-29"
+          "date": "2025-06-29",
+          "tags": []
         }
       ]
     },
@@ -1517,7 +1615,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-06-14",
-      "comment": null,
+      "comment": "一加一等于二，这是基本问题，不谈这个先谈那个，我选择闭嘴。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s29419068.jpg",
       "sources": [
         {
@@ -1525,7 +1623,8 @@
           "url": "https://book.douban.com/subject/27013716/",
           "status": "read",
           "rating": 5,
-          "date": "2025-06-14"
+          "date": "2025-06-14",
+          "tags": []
         }
       ]
     },
@@ -1536,7 +1635,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-06-02",
-      "comment": null,
+      "comment": "明白自身的局限性，持之以恒地做愿意做或性情相符的事，发最多的力在一处，打好手里的牌，是村上在传达的朴素坚实的人生之道，跑步所想往往只有跑起来才知道。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s3507580.jpg",
       "sources": [
         {
@@ -1544,7 +1643,8 @@
           "url": "https://book.douban.com/subject/3369600/",
           "status": "read",
           "rating": 3,
-          "date": "2025-06-02"
+          "date": "2025-06-02",
+          "tags": []
         }
       ]
     },
@@ -1555,7 +1655,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-05-23",
-      "comment": null,
+      "comment": "作为散文来说，每一章都有个鲜明独立的主题令人过目不忘；讨论严肃话题，它够有趣和大胆；作为90年代中期的书，它很先进又引经据典。最重要的是，它太好读了，简而言之，这本书旗帜鲜明地代表了王小波的幽默理性精神。",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s29419061.jpg",
       "sources": [
         {
@@ -1563,7 +1663,8 @@
           "url": "https://book.douban.com/subject/27013708/",
           "status": "read",
           "rating": 4,
-          "date": "2025-05-23"
+          "date": "2025-05-23",
+          "tags": []
         }
       ]
     },
@@ -1574,7 +1675,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-05-06",
-      "comment": null,
+      "comment": "有些人的彷徨诸如“新党”和“遗老”，点还是灭长明灯、留辫还是长毛、晚饭还是dinner，当“狗”还是“人”；但无得彷徨、无能彷徨的诸如女人或孩子更让人心碎，一辈子的希望操劳寄托于一束花或只是能在灶台前能搭把手，被动物美食一般狠狠惦记，敲骨吸髓之后再一脚把灵魂也踏碎，美其名曰倒反纲常替天行道；教人作恶或落得心有余悸的不但有恶俗传统，也有人性。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s34099293.jpg",
       "sources": [
         {
@@ -1582,7 +1683,8 @@
           "url": "https://book.douban.com/subject/1449348/",
           "status": "read",
           "rating": 5,
-          "date": "2025-05-06"
+          "date": "2025-05-06",
+          "tags": []
         }
       ]
     },
@@ -1593,7 +1695,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-04-24",
-      "comment": null,
+      "comment": "温馨朴实则荒诞错愕的故事下是刻意勾勒了的芸芸众生苦苦追寻的“平凡生活”的厚障壁，没有一位主人公选择呐喊，然而却是旧社会逼着他们发不出声。假洋鬼子也好赵老太爷也好，也都会在今日或者未来某日复活，彼时又会有多少人盘起辫子变成“钝刀斩他人，快刀斩自己”的阿Q呢？",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s34099286.jpg",
       "sources": [
         {
@@ -1601,7 +1703,8 @@
           "url": "https://book.douban.com/subject/1449351/",
           "status": "read",
           "rating": 4,
-          "date": "2025-04-24"
+          "date": "2025-04-24",
+          "tags": []
         }
       ]
     },
@@ -1612,7 +1715,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-04-21",
-      "comment": null,
+      "comment": "阿Q同于时代，孔乙己异于时代，至少杀头或者冻死街头上的时候心安理得总好过死不瞑目，麻木世俗总被批判，但人生不是为了让谁评价高低而活的。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s28314667.jpg",
       "sources": [
         {
@@ -1620,7 +1723,8 @@
           "url": "https://book.douban.com/subject/26639614/",
           "status": "read",
           "rating": 4,
-          "date": "2025-04-21"
+          "date": "2025-04-21",
+          "tags": []
         }
       ]
     },
@@ -1631,7 +1735,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-04-16",
-      "comment": null,
+      "comment": "书里的神道教观点并不喜欢，我把心动感定留存和感恩物品的付出也是用心养护的延伸；假设把每件物品看作植物，那不愿意费心栽培（失去心动感）的绿植的确不如扔掉或送人给心灵及居所都腾出空间。",
       "cover": "https://img2.doubanio.com/view/subject/s/public/s24607181.jpg",
       "sources": [
         {
@@ -1639,7 +1743,8 @@
           "url": "https://book.douban.com/subject/10747883/",
           "status": "read",
           "rating": 3,
-          "date": "2025-04-16"
+          "date": "2025-04-16",
+          "tags": []
         }
       ]
     },
@@ -1650,7 +1755,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-04-02",
-      "comment": null,
+      "comment": "整个世界活在余华的巨大架空想象中，的确但许多细节很考究又意犹未尽，在中篇里揉进了清末民初的民宿伦理。但它又太短了，短的不能让很多遗憾得以圆满，短的不能让溪镇在历经一些岁月看到林百家和陈耀武的故事，再次塑造了完美的男主角只不过这次是因为被狗男女和乱世送葬。但是写这些为什么？从前看余华总能从页梢渗出小人物面对时代的无力感和辛辣讽刺，文城的实却只像它的书名一样虚渺。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s33834057.jpg",
       "sources": [
         {
@@ -1658,7 +1763,8 @@
           "url": "https://book.douban.com/subject/35335514/",
           "status": "read",
           "rating": 3,
-          "date": "2025-04-02"
+          "date": "2025-04-02",
+          "tags": []
         }
       ]
     },
@@ -1669,7 +1775,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-03-22",
-      "comment": null,
+      "comment": "人性的恶需要追逐神性的善来弥补，因此只要平等不要平均。在白纸黑字、用自然的一个音符——残破的躯体内以灵魂为舵手用一生手书写的谱子中，已经能听见一个声音在说：生命本无意义，追逐意义本身的过程才是。这通往天堂的长阶是长是朝圣者的必经之路，艺术和写作所追求的“自由”又何尝不是呢？",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s29358614.jpg",
       "sources": [
         {
@@ -1677,7 +1783,8 @@
           "url": "https://book.douban.com/subject/20476928/",
           "status": "read",
           "rating": 5,
-          "date": "2025-03-22"
+          "date": "2025-03-22",
+          "tags": []
         }
       ]
     },
@@ -1688,7 +1795,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-03-09",
-      "comment": null,
+      "comment": "驹子自始至终都没进入岛村的心中，但更悲惨的是一生没有得到爱情和未来的叶子，驹子喜欢翻的月刊杂志和岛村爱不释手的西洋舞以作为见证者的叶子在如同能融掉一切雪水的火光下化为星河眼里融不进去的灰烬粒了。汽笛响起，离别的时候终于到了，他们能在都市重聚吗？",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s34667686.jpg",
       "sources": [
         {
@@ -1696,7 +1803,8 @@
           "url": "https://book.douban.com/subject/35818897/",
           "status": "read",
           "rating": 4,
-          "date": "2025-03-09"
+          "date": "2025-03-09",
+          "tags": []
         }
       ]
     },
@@ -1707,7 +1815,7 @@
       "status": "read",
       "rating": 4,
       "date": "2025-03-01",
-      "comment": null,
+      "comment": "正如柏木所说的改变世界的三种方式，柏木和住持选择了蔑视黑暗但又在黑暗中生存，鹤川发现自己和美的永恒距离后决定损坏自己仍然有光的肉身和自身如金阁映照周身的透明世界，而沟口选择了烧毁金阁寺又继续带着伤口活下去。如果说金阁是战前日本传统美的代表，那么很遗憾的是日本人注定要带着这份彷徨，美就在周身设定下永恒的距离且又毁灭不得的痛苦一直走下去。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s3511590.jpg",
       "sources": [
         {
@@ -1715,7 +1823,8 @@
           "url": "https://book.douban.com/subject/3391248/",
           "status": "read",
           "rating": 4,
-          "date": "2025-03-01"
+          "date": "2025-03-01",
+          "tags": []
         }
       ]
     },
@@ -1726,7 +1835,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-02-21",
-      "comment": null,
+      "comment": "选的很好 几乎是每本书的黄金摘录了\n与后期的哲理和境界升华到几进虚无的“黑暗光明”论相比我更喜欢史铁生年轻时所作的随笔十三、我与地坛等，既不乏味又阳光向上，感人之处每每能催人落泪",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s23578859.jpg",
       "sources": [
         {
@@ -1734,7 +1843,8 @@
           "url": "https://book.douban.com/subject/2058479/",
           "status": "read",
           "rating": 5,
-          "date": "2025-02-21"
+          "date": "2025-02-21",
+          "tags": []
         }
       ]
     },
@@ -1745,7 +1855,7 @@
       "status": "read",
       "rating": 2,
       "date": "2025-02-15",
-      "comment": null,
+      "comment": "疫情时代和网络时代的亲密关系危机这个话题很大很值得研究（看目录也看的出来）但preface和chapter1已经没欲望让人读下去了，除了理论就是肤浅研究，没有一丢丢可行性。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s34681712.jpg",
       "sources": [
         {
@@ -1753,7 +1863,8 @@
           "url": "https://book.douban.com/subject/36609121/",
           "status": "read",
           "rating": 2,
-          "date": "2025-02-15"
+          "date": "2025-02-15",
+          "tags": []
         }
       ]
     },
@@ -1764,7 +1875,7 @@
       "status": "read",
       "rating": 5,
       "date": "2025-02-15",
-      "comment": null,
+      "comment": "旧社会比野兽更残忍，吃人不吐骨头，最后连灵魂都敲打碾得稀碎。",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s1159924.jpg",
       "sources": [
         {
@@ -1772,7 +1883,8 @@
           "url": "https://book.douban.com/subject/1157003/",
           "status": "read",
           "rating": 5,
-          "date": "2025-02-15"
+          "date": "2025-02-15",
+          "tags": []
         }
       ]
     },
@@ -1783,7 +1895,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-02-15",
-      "comment": null,
+      "comment": "错误的是这个冷酷的世界还是孔乙己？",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s7030493.jpg",
       "sources": [
         {
@@ -1791,7 +1903,8 @@
           "url": "https://book.douban.com/subject/6872620/",
           "status": "read",
           "rating": 3,
-          "date": "2025-02-15"
+          "date": "2025-02-15",
+          "tags": []
         }
       ]
     },
@@ -1802,7 +1915,7 @@
       "status": "read",
       "rating": 3,
       "date": "2025-02-15",
-      "comment": null,
+      "comment": "看似是千重子至亲重聚和恋爱的主线，实际上无不凸显了时代变化和对传统的冲击，外加无死角渲染京都的多层次跨四季的美，文笔细腻独到令人称奇。总觉得读完意犹未尽，如果能多写一点就好了。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s27219149.jpg",
       "sources": [
         {
@@ -1810,7 +1923,8 @@
           "url": "https://book.douban.com/subject/25788092/",
           "status": "read",
           "rating": 3,
-          "date": "2025-02-15"
+          "date": "2025-02-15",
+          "tags": []
         }
       ]
     },
@@ -1829,7 +1943,8 @@
           "url": "https://book.douban.com/subject/5910656/",
           "status": "read",
           "rating": 5,
-          "date": "2025-01-12"
+          "date": "2025-01-12",
+          "tags": []
         }
       ]
     },
@@ -1840,7 +1955,7 @@
       "status": "read",
       "rating": 5,
       "date": "2021-12-05",
-      "comment": null,
+      "comment": "“除了天皇的生命，其他人的生命，包括自己，都是微不足道的。”\n\n\n天皇一家什么时候下地狱啊？😅",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s28297426.jpg",
       "sources": [
         {
@@ -1848,7 +1963,8 @@
           "url": "https://book.douban.com/subject/26545308/",
           "status": "read",
           "rating": 5,
-          "date": "2021-12-05"
+          "date": "2021-12-05",
+          "tags": []
         }
       ]
     },
@@ -1859,7 +1975,7 @@
       "status": "read",
       "rating": 4,
       "date": "2021-05-20",
-      "comment": null,
+      "comment": "这人与人之间该死的距离感",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s1228930.jpg",
       "sources": [
         {
@@ -1867,7 +1983,8 @@
           "url": "https://book.douban.com/subject/1046265/",
           "status": "read",
           "rating": 4,
-          "date": "2021-05-20"
+          "date": "2021-05-20",
+          "tags": []
         }
       ]
     },
@@ -1878,7 +1995,7 @@
       "status": "read",
       "rating": 5,
       "date": "2021-01-27",
-      "comment": null,
+      "comment": "发不出卷舌音的我果断选择了英音…",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s6048677.jpg",
       "sources": [
         {
@@ -1886,7 +2003,8 @@
           "url": "https://book.douban.com/subject/3863393/",
           "status": "read",
           "rating": 5,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -1905,7 +2023,8 @@
           "url": "https://book.douban.com/subject/10517238/",
           "status": "read",
           "rating": 5,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -1924,7 +2043,8 @@
           "url": "https://book.douban.com/subject/1082138/",
           "status": "read",
           "rating": 3,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -1943,7 +2063,8 @@
           "url": "https://book.douban.com/subject/20441957/",
           "status": "read",
           "rating": 5,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -1962,7 +2083,8 @@
           "url": "https://book.douban.com/subject/1005411/",
           "status": "read",
           "rating": 3,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -1981,7 +2103,8 @@
           "url": "https://book.douban.com/subject/4169424/",
           "status": "read",
           "rating": 4,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -2000,7 +2123,8 @@
           "url": "https://book.douban.com/subject/1465007/",
           "status": "read",
           "rating": 4,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -2019,7 +2143,8 @@
           "url": "https://book.douban.com/subject/1043485/",
           "status": "read",
           "rating": 4,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -2038,7 +2163,8 @@
           "url": "https://book.douban.com/subject/1010349/",
           "status": "read",
           "rating": 4,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -2057,7 +2183,8 @@
           "url": "https://book.douban.com/subject/1058360/",
           "status": "read",
           "rating": 5,
-          "date": "2021-01-27"
+          "date": "2021-01-27",
+          "tags": []
         }
       ]
     },
@@ -2068,7 +2195,7 @@
       "status": "read",
       "rating": 4,
       "date": "2020-10-25",
-      "comment": null,
+      "comment": "像个🤡一样可怜！像个🤡一样可怜！像个🤡一样可怜！",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s6100756.jpg",
       "sources": [
         {
@@ -2076,7 +2203,8 @@
           "url": "https://book.douban.com/subject/4011670/",
           "status": "read",
           "rating": 4,
-          "date": "2020-10-25"
+          "date": "2020-10-25",
+          "tags": []
         }
       ]
     },
@@ -2087,7 +2215,7 @@
       "status": "read",
       "rating": 5,
       "date": "2020-08-21",
-      "comment": null,
+      "comment": "苦难的情义",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s1258763.jpg",
       "sources": [
         {
@@ -2095,7 +2223,8 @@
           "url": "https://book.douban.com/subject/1041912/",
           "status": "read",
           "rating": 5,
-          "date": "2020-08-21"
+          "date": "2020-08-21",
+          "tags": []
         }
       ]
     },
@@ -2114,7 +2243,8 @@
           "url": "https://book.douban.com/subject/1858513/",
           "status": "read",
           "rating": 3,
-          "date": "2020-08-21"
+          "date": "2020-08-21",
+          "tags": []
         }
       ]
     },
@@ -2125,7 +2255,7 @@
       "status": "read",
       "rating": 5,
       "date": "2020-07-22",
-      "comment": null,
+      "comment": "“老大哥真的存在吗？”\n“当然，党是存在的，老大哥是党的化身。”\n“他是像我一样存在的吗？”\n“你并不存在。”",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s6166716.jpg",
       "sources": [
         {
@@ -2133,7 +2263,8 @@
           "url": "https://book.douban.com/subject/4820710/",
           "status": "read",
           "rating": 5,
-          "date": "2020-07-22"
+          "date": "2020-07-22",
+          "tags": []
         }
       ]
     },
@@ -2152,7 +2283,8 @@
           "url": "https://book.douban.com/subject/1060068/",
           "status": "read",
           "rating": 4,
-          "date": "2020-07-01"
+          "date": "2020-07-01",
+          "tags": []
         }
       ]
     },
@@ -2163,7 +2295,7 @@
       "status": "read",
       "rating": 5,
       "date": "2020-07-01",
-      "comment": null,
+      "comment": "东野圭吾入门书",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s24514468.jpg",
       "sources": [
         {
@@ -2171,7 +2303,8 @@
           "url": "https://book.douban.com/subject/10554308/",
           "status": "read",
           "rating": 5,
-          "date": "2020-07-01"
+          "date": "2020-07-01",
+          "tags": []
         }
       ]
     },
@@ -2182,7 +2315,7 @@
       "status": "read",
       "rating": 2,
       "date": "2020-03-25",
-      "comment": null,
+      "comment": "真正去过很多地方，就再也不喜欢他的书了。\n大冰很会讲故事，像极了莫言。",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s27466554.jpg",
       "sources": [
         {
@@ -2190,7 +2323,8 @@
           "url": "https://book.douban.com/subject/25984204/",
           "status": "read",
           "rating": 2,
-          "date": "2020-03-25"
+          "date": "2020-03-25",
+          "tags": []
         }
       ]
     },
@@ -2201,7 +2335,7 @@
       "status": "read",
       "rating": 5,
       "date": "2020-03-24",
-      "comment": null,
+      "comment": "内心宁静，沿途皆风景:\n史铁生是不幸的，他在最乐意施展抱负的青年双腿失灵；他也是幸运的，亲情、友情，爱情，还有陌生人的友善无一不缺。\n但我看到最多的，是他与地坛和解后在生命中发自内心的那种乐观、豁达，他从未因为自己的残疾给自己设限，他从未离开轮椅半步，但是他走过的路比我们大多数人都要多。\n人生虽不完美，但已经足够精彩。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s1151479.jpg",
       "sources": [
         {
@@ -2209,7 +2343,8 @@
           "url": "https://book.douban.com/subject/1209899/",
           "status": "read",
           "rating": 5,
-          "date": "2020-03-24"
+          "date": "2020-03-24",
+          "tags": []
         }
       ]
     },
@@ -2228,7 +2363,8 @@
           "url": "https://book.douban.com/subject/1062193/",
           "status": "read",
           "rating": 4,
-          "date": "2020-01-30"
+          "date": "2020-01-30",
+          "tags": []
         }
       ]
     },
@@ -2247,7 +2383,8 @@
           "url": "https://book.douban.com/subject/26298264/",
           "status": "read",
           "rating": 5,
-          "date": "2020-01-23"
+          "date": "2020-01-23",
+          "tags": []
         }
       ]
     },
@@ -2266,7 +2403,8 @@
           "url": "https://book.douban.com/subject/1089243/",
           "status": "read",
           "rating": 4,
-          "date": "2019-10-06"
+          "date": "2019-10-06",
+          "tags": []
         }
       ]
     },
@@ -2285,7 +2423,8 @@
           "url": "https://book.douban.com/subject/2143732/",
           "status": "read",
           "rating": 3,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2304,7 +2443,8 @@
           "url": "https://book.douban.com/subject/1013380/",
           "status": "read",
           "rating": 4,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2323,7 +2463,8 @@
           "url": "https://book.douban.com/subject/1085799/",
           "status": "read",
           "rating": 4,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2342,7 +2483,8 @@
           "url": "https://book.douban.com/subject/26954760/",
           "status": "read",
           "rating": 3,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2361,7 +2503,8 @@
           "url": "https://book.douban.com/subject/1019568/",
           "status": "read",
           "rating": 5,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2380,7 +2523,8 @@
           "url": "https://book.douban.com/subject/1043815/",
           "status": "read",
           "rating": 4,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2399,7 +2543,8 @@
           "url": "https://book.douban.com/subject/1016003/",
           "status": "read",
           "rating": 4,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2418,7 +2563,8 @@
           "url": "https://book.douban.com/subject/1082334/",
           "status": "read",
           "rating": 4,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2437,7 +2583,8 @@
           "url": "https://book.douban.com/subject/1361264/",
           "status": "read",
           "rating": 4,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2456,7 +2603,8 @@
           "url": "https://book.douban.com/subject/1023045/",
           "status": "read",
           "rating": 3,
-          "date": "2019-09-26"
+          "date": "2019-09-26",
+          "tags": []
         }
       ]
     },
@@ -2467,7 +2615,7 @@
       "status": "read",
       "rating": 3,
       "date": "2019-06-25",
-      "comment": null,
+      "comment": "每个计算机从业人员都值得看的一本书。",
       "cover": "https://img9.doubanio.com/view/subject/s/public/s3213246.jpg",
       "sources": [
         {
@@ -2475,7 +2623,8 @@
           "url": "https://book.douban.com/subject/1072313/",
           "status": "read",
           "rating": 3,
-          "date": "2019-06-25"
+          "date": "2019-06-25",
+          "tags": []
         }
       ]
     },
@@ -2486,7 +2635,7 @@
       "status": "read",
       "rating": 4,
       "date": "2019-06-25",
-      "comment": null,
+      "comment": "日本与中国——道与义;\n日本与美国——耻与罪。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s9140593.jpg",
       "sources": [
         {
@@ -2494,7 +2643,8 @@
           "url": "https://book.douban.com/subject/1022238/",
           "status": "read",
           "rating": 4,
-          "date": "2019-06-25"
+          "date": "2019-06-25",
+          "tags": []
         }
       ]
     },
@@ -2505,7 +2655,7 @@
       "status": "read",
       "rating": 5,
       "date": "2019-06-23",
-      "comment": null,
+      "comment": "第一本理财书，非常棒。",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s6530133.jpg",
       "sources": [
         {
@@ -2513,7 +2663,8 @@
           "url": "https://book.douban.com/subject/3576486/",
           "status": "read",
           "rating": 5,
-          "date": "2019-06-23"
+          "date": "2019-06-23",
+          "tags": []
         }
       ]
     },
@@ -2532,7 +2683,8 @@
           "url": "https://book.douban.com/subject/1041482/",
           "status": "read",
           "rating": 5,
-          "date": "2019-01-05"
+          "date": "2019-01-05",
+          "tags": []
         }
       ]
     },
@@ -2551,7 +2703,8 @@
           "url": "https://book.douban.com/subject/1082154/",
           "status": "read",
           "rating": 5,
-          "date": "2018-12-31"
+          "date": "2018-12-31",
+          "tags": []
         }
       ]
     },
@@ -2570,7 +2723,8 @@
           "url": "https://book.douban.com/subject/1029791/",
           "status": "read",
           "rating": 5,
-          "date": "2018-12-31"
+          "date": "2018-12-31",
+          "tags": []
         }
       ]
     },
@@ -2589,7 +2743,8 @@
           "url": "https://book.douban.com/subject/1022060/",
           "status": "read",
           "rating": 4,
-          "date": "2018-12-31"
+          "date": "2018-12-31",
+          "tags": []
         }
       ]
     },
@@ -2608,7 +2763,8 @@
           "url": "https://book.douban.com/subject/1873231/",
           "status": "read",
           "rating": 4,
-          "date": "2018-12-31"
+          "date": "2018-12-31",
+          "tags": []
         }
       ]
     },
@@ -2627,7 +2783,8 @@
           "url": "https://book.douban.com/subject/4242172/",
           "status": "read",
           "rating": 4,
-          "date": "2018-12-31"
+          "date": "2018-12-31",
+          "tags": []
         }
       ]
     },
@@ -2646,7 +2803,8 @@
           "url": "https://book.douban.com/subject/1200840/",
           "status": "read",
           "rating": 5,
-          "date": "2018-12-30"
+          "date": "2018-12-30",
+          "tags": []
         }
       ]
     },
@@ -2665,7 +2823,8 @@
           "url": "https://book.douban.com/subject/4913064/",
           "status": "read",
           "rating": 5,
-          "date": "2018-12-30"
+          "date": "2018-12-30",
+          "tags": []
         }
       ]
     },
@@ -2684,7 +2843,8 @@
           "url": "https://book.douban.com/subject/6082808/",
           "status": "read",
           "rating": 4,
-          "date": "2018-12-30"
+          "date": "2018-12-30",
+          "tags": []
         }
       ]
     },
@@ -2703,7 +2863,8 @@
           "url": "https://book.douban.com/subject/3259440/",
           "status": "read",
           "rating": 5,
-          "date": "2018-12-30"
+          "date": "2018-12-30",
+          "tags": []
         }
       ]
     },
@@ -2722,7 +2883,8 @@
           "url": "https://book.douban.com/subject/1084336/",
           "status": "read",
           "rating": 5,
-          "date": "2018-12-30"
+          "date": "2018-12-30",
+          "tags": []
         }
       ]
     },
@@ -2741,7 +2903,8 @@
           "url": "https://book.douban.com/subject/25862578/",
           "status": "read",
           "rating": 4,
-          "date": "2018-12-30"
+          "date": "2018-12-30",
+          "tags": []
         }
       ]
     },
@@ -2760,7 +2923,8 @@
           "url": "https://book.douban.com/subject/35732136/",
           "status": "reading",
           "rating": null,
-          "date": "2026-12-10"
+          "date": "2026-12-10",
+          "tags": []
         }
       ]
     },
@@ -2779,7 +2943,8 @@
           "url": "https://book.douban.com/subject/35365854/",
           "status": "reading",
           "rating": null,
-          "date": "2026-05-14"
+          "date": "2026-05-14",
+          "tags": []
         }
       ]
     },
@@ -2798,7 +2963,8 @@
           "url": "https://book.douban.com/subject/36062390/",
           "status": "reading",
           "rating": null,
-          "date": "2026-02-19"
+          "date": "2026-02-19",
+          "tags": []
         }
       ]
     },
@@ -2817,7 +2983,8 @@
           "url": "https://book.douban.com/subject/35271459/",
           "status": "reading",
           "rating": null,
-          "date": "2026-01-07"
+          "date": "2026-01-07",
+          "tags": []
         }
       ]
     },
@@ -2836,7 +3003,8 @@
           "url": "https://book.douban.com/subject/30347532/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-07-27"
+          "date": "2026-07-27",
+          "tags": []
         }
       ]
     },
@@ -2855,7 +3023,8 @@
           "url": "https://book.douban.com/subject/25887924/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-05-14"
+          "date": "2026-05-14",
+          "tags": []
         }
       ]
     },
@@ -2874,7 +3043,8 @@
           "url": "https://book.douban.com/subject/38417876/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-05-14"
+          "date": "2026-05-14",
+          "tags": []
         }
       ]
     },
@@ -2893,7 +3063,8 @@
           "url": "https://book.douban.com/subject/37445809/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-04-29"
+          "date": "2026-04-29",
+          "tags": []
         }
       ]
     },
@@ -2912,7 +3083,8 @@
           "url": "https://book.douban.com/subject/1004821/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-04-11"
+          "date": "2026-04-11",
+          "tags": []
         }
       ]
     },
@@ -2931,7 +3103,8 @@
           "url": "https://book.douban.com/subject/35170896/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-04-11"
+          "date": "2026-04-11",
+          "tags": []
         }
       ]
     },
@@ -2950,7 +3123,8 @@
           "url": "https://book.douban.com/subject/30389924/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-03-19"
+          "date": "2026-03-19",
+          "tags": []
         }
       ]
     },
@@ -2969,7 +3143,8 @@
           "url": "https://book.douban.com/subject/1775264/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-02-26"
+          "date": "2026-02-26",
+          "tags": []
         }
       ]
     },
@@ -2988,7 +3163,8 @@
           "url": "https://book.douban.com/subject/35876121/",
           "status": "to-read",
           "rating": null,
-          "date": "2026-02-19"
+          "date": "2026-02-19",
+          "tags": []
         }
       ]
     },
@@ -3007,7 +3183,8 @@
           "url": "https://book.douban.com/subject/26943161/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-12-23"
+          "date": "2025-12-23",
+          "tags": []
         }
       ]
     },
@@ -3026,7 +3203,8 @@
           "url": "https://book.douban.com/subject/34897115/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-10-22"
+          "date": "2025-10-22",
+          "tags": []
         }
       ]
     },
@@ -3045,7 +3223,8 @@
           "url": "https://book.douban.com/subject/35271460/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-10-22"
+          "date": "2025-10-22",
+          "tags": []
         }
       ]
     },
@@ -3064,7 +3243,8 @@
           "url": "https://book.douban.com/subject/1091904/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-10-05"
+          "date": "2025-10-05",
+          "tags": []
         }
       ]
     },
@@ -3083,7 +3263,8 @@
           "url": "https://book.douban.com/subject/36952996/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-09-21"
+          "date": "2025-09-21",
+          "tags": []
         }
       ]
     },
@@ -3102,7 +3283,8 @@
           "url": "https://book.douban.com/subject/36317738/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-09-21"
+          "date": "2025-09-21",
+          "tags": []
         }
       ]
     },
@@ -3121,7 +3303,8 @@
           "url": "https://book.douban.com/subject/20406553/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-09-17"
+          "date": "2025-09-17",
+          "tags": []
         }
       ]
     },
@@ -3140,7 +3323,8 @@
           "url": "https://book.douban.com/subject/36650268/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-08-31"
+          "date": "2025-08-31",
+          "tags": []
         }
       ]
     },
@@ -3159,7 +3343,8 @@
           "url": "https://book.douban.com/subject/35319723/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-08-27"
+          "date": "2025-08-27",
+          "tags": []
         }
       ]
     },
@@ -3178,7 +3363,8 @@
           "url": "https://book.douban.com/subject/33437381/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-08-24"
+          "date": "2025-08-24",
+          "tags": []
         }
       ]
     },
@@ -3197,7 +3383,8 @@
           "url": "https://book.douban.com/subject/2046977/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-08-15"
+          "date": "2025-08-15",
+          "tags": []
         }
       ]
     },
@@ -3216,7 +3403,8 @@
           "url": "https://book.douban.com/subject/36833597/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-07-09"
+          "date": "2025-07-09",
+          "tags": []
         }
       ]
     },
@@ -3235,7 +3423,8 @@
           "url": "https://book.douban.com/subject/36282838/",
           "status": "to-read",
           "rating": null,
-          "date": "2025-02-15"
+          "date": "2025-02-15",
+          "tags": []
         }
       ]
     },
@@ -3254,7 +3443,8 @@
           "url": "https://book.douban.com/subject/25773582/",
           "status": "to-read",
           "rating": null,
-          "date": "2024-12-27"
+          "date": "2024-12-27",
+          "tags": []
         }
       ]
     },
@@ -3265,7 +3455,7 @@
       "status": "to-read",
       "rating": null,
       "date": "2024-12-19",
-      "comment": null,
+      "comment": "除了中文写作指导外，还能看出白话文改革对其写作方式的影响—推荐by蚊子",
       "cover": "https://img3.doubanio.com/view/subject/s/public/s2724119.jpg",
       "sources": [
         {
@@ -3273,7 +3463,8 @@
           "url": "https://book.douban.com/subject/2261591/",
           "status": "to-read",
           "rating": null,
-          "date": "2024-12-19"
+          "date": "2024-12-19",
+          "tags": []
         }
       ]
     },
@@ -3292,7 +3483,8 @@
           "url": "https://book.douban.com/subject/1247769/",
           "status": "to-read",
           "rating": null,
-          "date": "2021-07-02"
+          "date": "2021-07-02",
+          "tags": []
         }
       ]
     },
@@ -3311,7 +3503,8 @@
           "url": "https://book.douban.com/subject/33384247/",
           "status": "to-read",
           "rating": null,
-          "date": "2021-01-14"
+          "date": "2021-01-14",
+          "tags": []
         }
       ]
     },
@@ -3330,7 +3523,8 @@
           "url": "https://book.douban.com/subject/3719533/",
           "status": "to-read",
           "rating": null,
-          "date": "2019-12-28"
+          "date": "2019-12-28",
+          "tags": []
         }
       ]
     },
@@ -3349,7 +3543,8 @@
           "url": "https://book.douban.com/subject/3162991/",
           "status": "to-read",
           "rating": null,
-          "date": "2019-12-28"
+          "date": "2019-12-28",
+          "tags": []
         }
       ]
     }

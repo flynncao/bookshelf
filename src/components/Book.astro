@@ -8,6 +8,9 @@ const filename = book.cover?.split('/').pop();
 const cover = filename && existsSync(new URL('../../public/covers/' + filename, import.meta.url))
   ? './covers/' + filename : book.cover;
 const mainSource = book.sources.find(source => source.name === '豆瓣') ?? book.sources[0];
+const dateSource = mainSource.date ? mainSource : book.sources.find(source => source.date);
+const dateLabel = book.status === 'read' && dateSource?.dateKind === 'added' ? '添加于'
+  : book.status === 'read' && dateSource?.status === 'read' ? '读完于' : '';
 const longReview = (book.comment?.length ?? 0) > 160;
 ---
 <li class="book" data-status={book.status}>
@@ -24,7 +27,7 @@ const longReview = (book.comment?.length ?? 0) > 160;
     <div class="badges">
       <span class={'badge status-' + book.status}>{labels[book.status]}</span>
       {book.rating && <span class="stars" aria-label={`评分 ${book.rating} / 5`}><span aria-hidden="true">{'★'.repeat(book.rating)}{'☆'.repeat(5 - book.rating)}</span> {book.rating}/5</span>}
-      {book.date && <span class="badge">{book.date}</span>}
+      {book.date && <span class="badge">{dateLabel && dateLabel + ' '}{book.date}</span>}
     </div>
     {book.comment && (longReview
       ? <details class="review"><summary><span class="review-excerpt">{book.comment.slice(0, 140)}… </span><span class="more">展开短评</span><span class="less">收起短评</span></summary><p class="note">{book.comment}</p></details>

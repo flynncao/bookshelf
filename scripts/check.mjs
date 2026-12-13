@@ -20,7 +20,8 @@ function onlyKeys(record, allowed) {
 }
 onlyKeys(snapshot, ['updated', 'books']);
 for (const record of goodreads) {
-  onlyKeys(record, ['url', 'title', 'author', 'status', 'date', 'rating', 'comment', 'doubanId']);
+  onlyKeys(record, ['url', 'title', 'author', 'status', 'date', 'rating', 'comment', 'doubanId', 'tags', 'dateKind']);
+  assert.ok(!record.dateKind || (record.dateKind === 'added' && record.status === 'read' && record.date));
 }
 const grByUrl = new Map(goodreads.map(row => [row.url, row]));
 assert.equal(grByUrl.size, goodreads.length);
@@ -36,7 +37,9 @@ for (const book of snapshot.books) {
   const db = book.sources.find(source => source.name === '豆瓣');
   const gr = book.sources.find(source => source.name === 'Goodreads');
   for (const source of book.sources) {
-    onlyKeys(source, ['name', 'url', 'status', 'rating', 'date']);
+    onlyKeys(source, ['name', 'url', 'status', 'rating', 'date', 'tags', 'dateKind', 'comment']);
+    const tags = source.tags ?? [];
+    assert.ok(Array.isArray(tags) && tags.every(tag => typeof tag === 'string' && tag.trim()));
     const allowed = source.name === '豆瓣' ? /^https:\/\/book\.douban\.com\/subject\/\d+\/$/
       : source.name === 'Goodreads' ? /^https:\/\/www\.goodreads\.com\/book\/show\/[\w.%-]+$/ : null;
     assert.ok(allowed?.test(source.url), 'Unknown book source');
@@ -47,7 +50,10 @@ for (const book of snapshot.books) {
   if (gr) {
     const record = grByUrl.get(gr.url);
     assert.ok(record);
-    for (const key of ['status', 'date', 'rating']) assert.equal(gr[key], record[key]);
+    for (const key of ['status', 'date', 'dateKind', 'rating']) assert.equal(gr[key], record[key]);
+    assert.deepEqual(gr.tags ?? [], record.tags ?? []);
+    assert.ok(!(gr.tags ?? []).some(tag => ['read', 'currently-reading', 'to-read'].includes(tag)));
+    if (record.comment) assert.equal(gr.comment ?? book.comment, record.comment);
     if (db) assert.equal(db.url, 'https://book.douban.com/subject/' + record.doubanId + '/');
     grByUrl.delete(gr.url);
   }

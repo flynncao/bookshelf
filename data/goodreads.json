@@ -26,7 +26,8 @@
     "status": "read",
     "rating": 4,
     "date": "May 04, 2025",
-    "comment": "I really lvoe John Zelle’s approach to breaking down complex concepts—it’s a great example of computational thinking in action."
+    "comment": "I really lvoe John Zelle’s approach to breaking down complex concepts—it’s a great example of computational thinking in action.",
+    "dateKind": "added"
   },
   {
     "title": "Rita Hayworth and Shawshank Redemption",
@@ -46,7 +47,8 @@
     "rating": 4,
     "date": "Jan 21, 2025",
     "comment": "The sections discussing the pros and cons of dropping social media and other \"productivity\" tools are particularly useful. The breakdown of the FoMO effect teaches not only how to capture people's attention but also delivers a powerful reminder to those of us who rely on tweet reactions and reposts to simulate meaningful interactions. The strategies for distinguishing between work and life through a fixed schedule, as well as further reducing shallow work, may prove to be more effective and practical than those in Atomic Habits. Many of the ideas presented in this book resonate with those of David Allen, particularly the emphasis on minimizing the mental burden of the present moment to create an environment conducive to uninterrupted flow.",
-    "doubanId": "26649613"
+    "doubanId": "26649613",
+    "dateKind": "added"
   },
   {
     "title": "The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life",
@@ -122,7 +124,8 @@
     "rating": 3,
     "date": "May 01, 2023",
     "comment": null,
-    "doubanId": "1770782"
+    "doubanId": "1770782",
+    "dateKind": "added"
   },
   {
     "title": "One Man's View of the World",
@@ -379,7 +382,10 @@
     "status": "to-read",
     "rating": 4,
     "date": "Feb 24, 2024",
-    "comment": null
+    "comment": null,
+    "tags": [
+      "javascript"
+    ]
   },
   {
     "title": "Effective TypeScript: 62 Specific Ways to Improve Your TypeScript",
